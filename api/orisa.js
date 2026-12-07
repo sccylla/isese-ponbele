@@ -56,13 +56,13 @@ function page(o){
     '<script type="application/ld+json">'+jsonLd+'</script></head>'+
     '<body data-page="orisa">'+
     '<header class="site-header"><div class="container nav">'+
-      '<a class="brand" href="/index.html" aria-label="Isese Ponbele home"><img src="/assets/isese-ponbele-logo-polished.webp" alt=""><span class="brand-copy"><strong>ISESE PONBELE</strong><small>Yoruba Traditional Knowledge House</small></span></a>'+
+      '<a class="brand" href="/" aria-label="Isese Ponbele home"><img src="/assets/isese-ponbele-logo-polished.webp" alt=""><span class="brand-copy"><strong>ISESE PONBELE</strong><small>Yoruba Traditional Knowledge House</small></span></a>'+
       '<button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false"><span></span></button>'+
-      '<nav class="nav-links" aria-label="Primary navigation"><a href="/index.html">Home</a><a class="active" href="/orisas.html">Òrìṣà</a><a href="/oogun.html">Oogun & Ìwòsàn</a><a href="/dictionary.html">Dictionary</a><a href="/store.html">Store</a><a class="consult-link" href="/consultation.html">Consultation</a></nav>'+
+      '<nav class="nav-links" aria-label="Primary navigation"><a href="/">Home</a><a class="active" href="/orisas.html">Òrìṣà</a><a href="/oogun.html">Oogun & Ìwòsàn</a><a href="/dictionary.html">Dictionary</a><a href="/store.html">Store</a><a class="consult-link" href="/consultation.html">Consultation</a></nav>'+
     '</div></header>'+
     '<main>'+
       '<section class="orisa-live-hero"><div class="container">'+
-        '<div class="breadcrumbs"><a href="/index.html">Home</a><span>/</span><a href="/orisas.html">Òrìṣà</a><span>/</span><span>'+esc(o.name)+'</span></div>'+
+        '<div class="breadcrumbs"><a href="/">Home</a><span>/</span><a href="/orisas.html">Òrìṣà</a><span>/</span><span>'+esc(o.name)+'</span></div>'+
         '<div class="orisa-live-hero-grid"><div>'+
           '<p class="orisa-live-kicker">ISESE PONBELE • YORUBA CULTURAL PUBLICATION</p>'+
           '<h1 class="orisa-live-title">'+esc(o.name)+'</h1>'+
