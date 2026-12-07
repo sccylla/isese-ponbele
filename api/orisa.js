@@ -9,27 +9,6 @@ function relatedFor(o){
     return B-A;
   }).slice(0,4);
 }
-function documentHtml(record) {
-  const pages = (record.folios || []).map(folio => `
-    <figure class="archive-folio">
-      <a href="${esc(folio.src)}" aria-label="Enlarge printed page ${folio.page}">
-        <img src="${esc(folio.src)}" loading="lazy" alt="${esc(record.title)}, printed page ${folio.page}">
-      </a>
-      <figcaption>Printed page ${folio.page} · ${esc(record.credit)}</figcaption>
-    </figure>`).join('');
-  let bookReader = '';
-  if (record.folios?.length) {
-    const first = record.folios[0];
-    const book = first.src.includes('/johnson-') ? 'historyofyorubas00john' : 'b21781370';
-    const url = 'https://archive.org/embed/' + book + '/page/' + first.page + '/mode/1up';
-    bookReader = `<details class="book-reader"><summary>Read beyond these pages in the full book</summary>
-      <iframe loading="lazy" title="${esc(record.title)} — full book" data-src="${esc(url)}"></iframe></details>`;
-  }
-  return `<section class="original-record"><h3>${esc(record.title)}</h3><p>${esc(record.note)}</p>
-    ${record.quote ? '<blockquote>' + esc(record.quote) + '</blockquote>' : ''}
-    ${pages ? '<div class="archive-folios">' + pages + '</div>' : ''}
-    ${bookReader}<a class="original-link" href="${esc(record.href)}">Open original at ${esc(new URL(record.href).hostname.replace(/^www\./, ''))} ↗</a></section>`;
-}
 function socialIcons(){
   return '<div class="footer-socials" aria-label="Isese Ponbele social media">'+
     '<a href="https://www.tiktok.com/@iseseponbele" target="_blank" rel="me noopener" aria-label="TikTok"><span class="social-mark">TT</span><b>TikTok</b></a>'+
@@ -67,13 +46,12 @@ function page(o){
     '</a>'
   ).join('');
   const themes=(o.domains||[]).join(' • ');
-  const originals=o.documents.map(documentHtml).join('');
 
   return '<!doctype html><html lang="en"><head>'+
     '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#120704">'+
     '<title>'+esc(title)+'</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'+
     '<link rel="canonical" href="'+esc(url)+'"><link rel="icon" type="image/webp" href="/assets/isese-ponbele-logo-polished.webp">'+
-    '<link rel="stylesheet" href="/styles.css?v=20261009-live-doc-v2"><link rel="stylesheet" href="/orisa-documents.css">'+
+    '<link rel="stylesheet" href="/styles.css?v=20261009-live-doc-v2">'+
     '<meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+esc(url)+'"><meta property="og:image" content="'+esc(o.image)+'">'+
     '<script type="application/ld+json">'+jsonLd+'</script></head>'+
     '<body data-page="orisa">'+
@@ -88,23 +66,21 @@ function page(o){
         '<div class="orisa-live-hero-grid"><div>'+
           '<p class="orisa-live-kicker">ISESE PONBELE • YORUBA CULTURAL PUBLICATION</p>'+
           '<h1 class="orisa-live-title">'+esc(o.name)+'</h1>'+
-          '<p class="orisa-live-lead">'+esc(o.lead)+'</p><a class="original-jump" href="#original-documents">Read original documents ↓</a>'+
+          '<p class="orisa-live-lead">'+esc(o.lead)+'</p>'+
         '</div>'+
         '<figure class="orisa-live-hero-media"><img src="'+esc(o.image)+'" alt="'+esc(o.imageCaption||('Cultural documentation for '+o.name))+'" referrerpolicy="no-referrer"><figcaption>'+esc(o.imageCaption||('Cultural documentation for '+o.name))+'</figcaption></figure></div>'+
         '<div class="orisa-live-meta">'+
           '<div><small>Classification</small><strong>'+esc(o.classification)+'</strong></div>'+
           '<div><small>Core themes</small><strong>'+esc(themes)+'</strong></div>'+
-          '<div><small>Original documents</small><strong>'+o.documents.length+'</strong></div>'+
           '<div><small>Chapters</small><strong>'+chapters.length+' chapters</strong></div>'+
         '</div>'+
       '</div></section>'+
       '<section class="orisa-live-body"><div class="container orisa-live-layout">'+
         '<article class="orisa-live-article">'+
           chapterHtml+
-          '<section id="original-documents" class="orisa-live-chapter"><h2>Original documents</h2>'+originals+'</section>'+
         '</article>'+
         '<aside class="orisa-live-aside">'+
-          '<div class="orisa-live-aside-block orisa-live-toc"><strong>On this page</strong>'+toc+'<a href="#original-documents">Original documents</a></div>'+
+          '<div class="orisa-live-aside-block orisa-live-toc"><strong>On this page</strong>'+toc+'</div>'+
           '<div class="orisa-live-note"><small>Key themes</small><strong>'+esc((o.domains||[]).slice(0,4).join(' • '))+'</strong></div>'+
           '<div class="orisa-live-aside-block"><strong>Related Òrìṣà</strong><div class="orisa-live-related">'+relatedHtml+'</div></div>'+
         '</aside>'+
@@ -117,7 +93,7 @@ function page(o){
       '<div class="footer-col footer-motto"><strong>Àṣẹ.<br>Ìmọ̀.<br>Ilé.<br>Generations.</strong></div>'+
     '</div><div class="footer-bottom"><span>© 2026 ISESE PONBELE. All rights reserved.</span><span>Knowledge • Culture • Spirituality • Community</span></div></div></footer>'+
     '<script>(function(){var b=document.querySelector(".menu-btn"),n=document.querySelector(".nav-links");if(!b||!n)return;b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",String(o));document.body.classList.toggle("menu-open",o)});})();</script>'+
-    '<script src="/orisa-reader.js" defer></script></body></html>';
+    '</body></html>';
 }
 module.exports=(req,res)=>{
   const slug=String(req.query.slug||'').replace(/^\/+|\/+$/g,'');
