@@ -28,7 +28,7 @@ const html = fs.readFileSync(file, 'utf8');
 const markers = /<!-- ORISA_PUBLICATIONS_START -->[\s\S]*?<!-- ORISA_PUBLICATIONS_END -->/;
 if (!markers.test(html)) throw new Error('Missing publication link markers in orisas.html');
 const cards = orisas.map(o => `    <a class="orisa-card orisa-publication-card" href="/orisa/${encodeURIComponent(o.slug)}">
-      <div class="orisa-card-media"><img src="${esc(o.image)}" alt="${esc(o.imageCaption || ('Cultural context for ' + o.name))}" loading="lazy" referrerpolicy="no-referrer"><span>LONG-FORM DOCUMENTARY</span></div>
+      <div class="orisa-card-media"><img src="${esc(o.image)}" alt="${esc(o.imageCaption || ('Cultural context for ' + o.name))}" loading="lazy" referrerpolicy="no-referrer"><span>ORIGINAL DOCUMENTS</span></div>
       <div class="orisa-card-content"><small>${esc(o.classification)}</small><h3>${esc(o.name)}</h3><p>${esc(o.lead)}</p><div class="domain-row">${o.domains.map(d => '<span>' + esc(d) + '</span>').join('')}</div><b>Read publication →</b></div>
     </a>`).join('\n');
 write('orisas.html', html.replace(markers, '<!-- ORISA_PUBLICATIONS_START -->\n' + cards + '\n    <!-- ORISA_PUBLICATIONS_END -->'));

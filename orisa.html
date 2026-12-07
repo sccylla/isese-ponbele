@@ -10,7 +10,10 @@
 
   <meta name="description" content="Explore a long-form Yoruba Òrìṣà documentary with cultural history, oral tradition, material culture, sacred geography and regional variation.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-</head>
+<script>
+    const slug = new URLSearchParams(location.search).get('id') || 'orunmila';
+    location.replace(/^[a-z-]+$/.test(slug) ? '/orisa/' + encodeURIComponent(slug) : '/orisas.html');
+  </script></head>
 <body data-page="orisa"><header class="site-header">
   <div class="container nav">
     <a class="brand" href="index.html" aria-label="Isese Ponbele home">
@@ -55,4 +58,4 @@
     <div class="footer-bottom"><span>© 2026 ISESE PONBELE. All rights reserved.</span><span>Knowledge • Culture • Spirituality • Community</span></div>
   </div>
 </footer>
-<script src="data.js"></script><script src="orisa-publications.js?v=20261009-orisa-full-v1"></script><script src="app.js?v=20261009-brand-plain-v2"></script></body></html>
+</body></html>
