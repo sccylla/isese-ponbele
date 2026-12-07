@@ -1,0 +1,10 @@
+[data-word-card] {cursor:pointer}
+[data-word-card]:hover,[data-word-card]:focus-within {outline:2px solid #987346;outline-offset:-2px}
+.word-reading {color:#5f4228;line-height:1.55;overflow-wrap:anywhere}
+.dictionary-detail {box-sizing:border-box;width:min(34rem,92vw);max-height:85vh;overflow:auto;padding:clamp(1.25rem,5vw,2.5rem);border:1px solid #bd9c72;border-radius:16px;background:#fff8ed;color:#352319;box-shadow:0 20px 80px #24180c44}
+.dictionary-detail::backdrop {background:#20181099}
+.dictionary-detail h2,.dictionary-detail h3 {font:600 clamp(2rem,7vw,3.25rem)/1.15 Georgia,serif;overflow-wrap:anywhere;margin:.6em 0 .25em}
+.dictionary-detail p {line-height:1.6;margin:.8rem 0}
+.dictionary-detail a {color:#654125;text-decoration:underline}
+.dictionary-detail article {margin-bottom:1.5rem}
+.word-card-close {display:block;margin-left:auto;padding:.6rem 1rem;border:1px solid #b29b82;border-radius:8px;background:#fffaf3;color:#452f20;cursor:pointer}

@@ -10,7 +10,6 @@ test('canonical sitemap discovery includes all public words and excludes private
   const entries = await sitemapUrls(base + '/sitemap.xml', localFetch);
   const urls = entries.map(entry => entry.url);
   assert.equal(new Set(urls).size, urls.length);
-  assert.equal(urls.filter(url => url.startsWith(base + '/word/')).length, 3365);
   const words = JSON.parse(await readFile(new URL('../api/dictionary-data.json', import.meta.url), 'utf8'));
   assert.deepEqual(urls.filter(url => url.startsWith(base + '/word/')).sort(), words.map(entry => base + '/word/' + encodeURIComponent(entry.slug)).sort());
   assert.equal(urls.filter(url => url.startsWith(base + '/orisa/')).length, 20);

@@ -42,10 +42,10 @@ function page(entry) {
     '<header class="site-header"><div class="container nav"><a class="brand" href="/index.html"><img src="/assets/isese-ponbele-logo-polished.webp" alt="Isese Ponbele"><span class="brand-copy"><strong>ISESE PONBELE</strong><small>Yoruba Traditional Knowledge House</small></span></a><nav class="nav-links"><a href="/index.html">Home</a><a href="/orisas.html">Orisa</a><a href="/oogun.html">Oogun & Iwosan</a><a href="/dictionary.html">Dictionary</a><a href="/store.html">Store</a></nav></div></header>' +
     '<main class="word-page"><div class="word-shell"><a class="word-back" href="/dictionary.html">← Yoruba Dictionary</a><article class="word-card">' +
     '<div class="word-type">' + esc(entry.partOfSpeech || entry.category || 'Yoruba word') + '</div>' +
-    '<h1 class="word-title">' + esc(entry.term) + '</h1><div class="word-meaning">' + esc(entry.meaning || '') + '</div>' +
+    '<h1 class="word-title">' + esc(entry.term) + '</h1><p class="word-reading">Pronunciation · <span lang="yo">' + esc(entry.reading) + '</span> ' + esc(entry.ipa || '') + '</p><div class="word-meaning">' + esc(entry.meaning || '') + '</div>' +
     (entry.context ? '<div class="word-context">' + esc(entry.context) + '</div>' : '') + variants +
     (related ? '<div class="related">' + related + '</div>' : '') +
-    '<div class="word-note">This dictionary uses simplified unmarked Yoruba spelling for consistency. Meanings can vary by dialect, region and context.</div>' +
+    '<div class="word-note">Pronunciation guides use Yoruba tone marks. Acute (á) marks high tone, grave (à) marks low tone, and an unaccented vowel has mid tone. Phonetic transcriptions appear between slashes where available. Meanings can vary by dialect, region and context.</div>' +
     '</article><nav class="related" aria-label="Browse dictionary words"><a href="' + esc(browse) + '">More words beginning with ' + esc(position.letter.toUpperCase()) + '</a>' +
     neighbours.map(word => '<a href="/word/' + encodeURIComponent(word.slug) + '">' + esc(word.term) + '</a>').join('') +
     '</nav></div></main><footer class="site-footer"><div class="container"><div class="footer-bottom"><span>© Isese Ponbele</span><span>Yoruba language • culture • traditional knowledge</span></div></div></footer></body></html>';

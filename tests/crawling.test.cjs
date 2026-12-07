@@ -18,7 +18,7 @@ function render(handler, query) {
 
 const links = html => [...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => new URL(m[1].replace(/&amp;/g, '&'), SITE));
 
-test('all 3,365 definitions are reachable through HTML links without JavaScript', t => {
+test('all dictionary definitions are reachable through HTML links without JavaScript', t => {
   const queue = ['/dictionary.html'];
   const visited = new Set();
   const reachedWords = new Set();

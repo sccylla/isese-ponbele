@@ -344,7 +344,7 @@
     draw();
   }
 
-  function renderDictionary(){
+  async function renderDictionary(){
     const root=$('#dictionary-list'); if(!root) return;
     const q=$('#dictionary-search');
     const alphabet=$('#alphabet');
@@ -365,7 +365,16 @@
       .replace(/[ṣṢ]/g,m=>m==='Ṣ'?'S':'s')
       .toLowerCase();
 
-    const rowsAll=[...DATA.dictionary].sort((a,b)=>
+    let entries;
+    try {
+      const response = await fetch('/api/dictionary?format=json');
+      if (!response.ok) throw new Error('Dictionary unavailable');
+      entries = await response.json();
+    } catch {
+      root.innerHTML = '<p>Dictionary search could not load. <a href="/dictionary">Browse the A–Z dictionary</a>.</p>';
+      return;
+    }
+    const rowsAll=entries.sort((a,b)=>
       strip(a.term).localeCompare(strip(b.term),'en',{sensitivity:'base'}) ||
       String(a.term).localeCompare(String(b.term),'yo')
     );
@@ -393,7 +402,7 @@
         const termNorm=strip(x.term);
         const letterOk=!letter||termNorm.startsWith(letter.toLowerCase());
         const catOk=category==='All'||(x.category||'General Yoruba')===category;
-        const hay=strip([x.term,x.meaning,x.context,x.category,x.partOfSpeech,...(x.related||[]),...(x.aliases||[])].join(' '));
+        const hay=strip([x.term,x.reading,x.meaning,x.context,x.category,x.partOfSpeech,...(x.related||[]),...(x.aliases||[])].join(' '));
         return letterOk&&catOk&&(!query||hay.includes(query));
       });
 
@@ -405,9 +414,10 @@
       }
 
       const shown=rows.slice(0,visible);
-      root.innerHTML=shown.length?shown.map(x=>`<article class="dictionary-entry dictionary-row">
+      root.innerHTML=shown.length?shown.map(x=>`<article class="dictionary-entry dictionary-row" data-word-card>
         <div class="dictionary-word-column">
           <h3><a class="dictionary-word-link" href="/word/${esc(x.slug||'')}">${esc(x.term)}</a></h3>
+          <p class="word-reading">Pronunciation · <span lang="yo">${esc(x.reading)}</span> ${esc(x.ipa || '')}</p>
           ${x.partOfSpeech?`<span class="dictionary-pos">${esc(cleanPos(x.partOfSpeech))}</span>`:''}
           <span class="dictionary-category-label">${esc(x.category||'General Yoruba')}</span>
         </div>
