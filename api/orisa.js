@@ -53,7 +53,7 @@ function page(o){
     '<link rel="canonical" href="'+esc(url)+'"><link rel="icon" type="image/webp" href="/assets/isese-ponbele-logo-polished.webp">'+
     '<link rel="stylesheet" href="/styles.css?v=20261009-live-doc-v2">'+
     '<meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+esc(url)+'"><meta property="og:image" content="'+esc(o.image)+'">'+
-    '<script type="application/ld+json">'+jsonLd+'</script></head>'+
+    '<script type="application/ld+json">'+jsonLd+'</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6737830482121192" crossorigin="anonymous"></script></head>'+
     '<body data-page="orisa">'+
     '<header class="site-header"><div class="container nav">'+
       '<a class="brand" href="/" aria-label="Isese Ponbele home"><img src="/assets/isese-ponbele-logo-polished.webp" alt=""><span class="brand-copy"><strong>ISESE PONBELE</strong><small>Yoruba Traditional Knowledge House</small></span></a>'+
