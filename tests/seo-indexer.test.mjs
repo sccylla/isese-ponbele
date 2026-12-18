@@ -4,12 +4,22 @@ import {readFile} from 'node:fs/promises';
 import {sitemapUrls, choose, submit, main} from '../scripts/seo-indexer.mjs';
 
 const base = 'https://www.onisese.ng';
-const localFetch = async url => new Response(await readFile(new URL('../' + new URL(url).pathname.slice(1), import.meta.url), 'utf8'));
+import releases from '../api/releases.js';
+const localFetch = async url => {
+  const path = new URL(url).pathname;
+  if (path === '/sitemap-formulas.xml') {
+    let xml;
+    releases({query:{slug:'sitemap'}},{setHeader(){},end(body){xml=body}});
+    return new Response(xml);
+  }
+  return new Response(await readFile(new URL('..' + path, import.meta.url), 'utf8'));
+};
 
 test('canonical sitemap discovery includes all public words and excludes private routes', async () => {
   const entries = await sitemapUrls(base + '/sitemap.xml', localFetch);
   const urls = entries.map(entry => entry.url);
   assert.equal(new Set(urls).size, urls.length);
+  assert.ok(urls.includes(base + '/oogun/latest'));
   const words = JSON.parse(await readFile(new URL('../api/dictionary-data.json', import.meta.url), 'utf8'));
   assert.deepEqual(urls.filter(url => url.startsWith(base + '/word/')).sort(), words.map(entry => base + '/word/' + encodeURIComponent(entry.slug)).sort());
   assert.equal(urls.filter(url => url.startsWith(base + '/orisa/')).length, 20);
