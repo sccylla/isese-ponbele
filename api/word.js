@@ -10,7 +10,7 @@ function esc(v='') {
 }
 function page(entry) {
   const position = positions.get(entry.slug);
-  const neighbours = [sorted[position.index - 1], sorted[position.index + 1]].filter(Boolean);
+  const neighbours = sorted.slice(Math.max(0,position.index-4),position.index+5).filter(word=>word.slug!==entry.slug);
   const browse = browsePath(position.letter, position.page);
   const canonical = SITE + '/word/' + encodeURIComponent(entry.slug);
   const title = entry.term + ' in Yoruba: Meaning and Pronunciation | Isese Ponbele';
