@@ -7,10 +7,13 @@
 .formula-sample p,.oogun-preview-card .formula-sample p{
   margin:5px 0 0;min-height:0;font-size:17px;font-weight:600;line-height:1.36;color:#342613
 }
-.formula-sample p.sample-note,.oogun-preview-card .formula-sample p.sample-note{
-  font-size:15px;font-weight:450;color:#594431
-}
 .protected-document .formula-sample{margin-top:22px}
 .protected-document .formula-sample p{font-size:19px}
 .oogun-preview-card a.text-link{font-size:15px;color:#764011}
 .oogun-preview-card .locked-pill,.oogun-preview-card .oogun-category-pill{font-size:12px}
+
+.oogun-card-top{flex-wrap:wrap}
+.oogun-preview-card .locked-pill{padding:5px 10px;line-height:1.4}
+.formula-sample ul{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:8px 0 0;list-style:none}
+.formula-sample li{max-width:100%;padding:4px 10px;border-radius:8px;background:#fffaf0;border:1px solid #e2c995;font-size:16px;line-height:1.35;font-weight:600;color:#402814}
+.protected-document .formula-sample li{font-size:18px}
