@@ -47,13 +47,13 @@ function page(o){
   ).join('');
   const themes=(o.domains||[]).join(' • ');
 
-  return '<!doctype html><html lang="en"><head>'+
+  return '<!doctype html><html lang="en"><head><link rel="preload" href="/assets/baloo-2-yo.woff2" as="font" type="font/woff2" crossorigin>'+
     '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#120704">'+
     '<title>'+esc(title)+'</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'+
     '<link rel="canonical" href="'+esc(url)+'"><link rel="icon" type="image/webp" href="/assets/isese-ponbele-logo-polished.webp">'+
-    '<link rel="stylesheet" href="/styles.css?v=20261009-live-doc-v2">'+
+    '<link rel="stylesheet" href="/styles.css?v=baloo-1">'+
     '<meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+esc(url)+'"><meta property="og:image" content="'+esc(o.image)+'">'+
-    '<script type="application/ld+json">'+jsonLd+'</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6737830482121192" crossorigin="anonymous"></script><link rel="stylesheet" href="/edition.css?v=1"></head>'+
+    '<script type="application/ld+json">'+jsonLd+'</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6737830482121192" crossorigin="anonymous"></script><link rel="stylesheet" href="/edition.css?v=baloo-1"></head>'+
     '<body data-page="orisa">'+
     '<header class="site-header"><div class="container nav">'+
       '<a class="brand" href="/" aria-label="Isese Ponbele home"><img src="/assets/isese-ponbele-logo-polished.webp" alt=""><span class="brand-copy"><strong>ISESE PONBELE</strong><small>Yoruba Traditional Knowledge House</small></span></a>'+

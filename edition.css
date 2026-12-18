@@ -4,65 +4,65 @@ body{margin:0;background:var(--ip-paper);color:#30261e}
 body .site-header,body.reference-home .site-header{background:#101414!important;border-bottom:1px solid #ffffff26!important;box-shadow:none!important;position:sticky!important;top:0}
 body .site-header .nav{min-height:76px;max-width:1240px;width:90%;margin:auto;gap:18px}
 body .site-header .brand img{width:52px!important;height:52px!important;object-fit:contain;filter:none!important}
-body .site-header .brand-copy strong{color:#fff1d5!important;font: bold 18px Georgia,serif!important;letter-spacing:1px}
+body .site-header .brand-copy strong{color:#fff1d5!important;font: bold 18px var(--type)!important;letter-spacing:1px}
 body .site-header .brand-copy small{font-size:10px;color:#dfc8a3}
-body .site-header .nav-links a{font:600 14px/1.5 Arial,sans-serif;color:#f5ecdf}
+body .site-header .nav-links a{font:600 16px/1.35 var(--type);color:#f5ecdf}
 body .site-header .nav-links a:is(.active,:hover){color:var(--ip-gold)}
 body .site-header .nav-links .consult-link{border:1px solid #e3ba7b!important;background:transparent!important;color:#ffda9a!important;border-radius:6px;box-shadow:none}
 body .site-header .nav-links .consult-link:hover{background:#46331f!important}
 body .social-dock,body .site-scroll-progress{display:none!important}
 body .site-footer{background:#101414!important}
 body .page-hero,body .dictionary-hero,body .orisa-live-hero{background:radial-gradient(ellipse at right top,#403320,transparent 62%),#101616!important;color:#fff5df}
-body .page-hero .page-title,body .dictionary-hero h1,body .orisa-live-hero .orisa-live-title{font:normal clamp(34px,4.8vw,68px)/1.18 Georgia,serif!important;color:#fff6e4!important;max-width:26ch;letter-spacing:-.025em;text-shadow:none}
+body .page-hero .page-title,body .dictionary-hero h1,body .orisa-live-hero .orisa-live-title{font:normal clamp(34px,4.8vw,68px)/1.18 var(--type)!important;color:#fff6e4!important;max-width:26ch;letter-spacing:-.025em;text-shadow:none}
 body .page-hero .page-lead,body .orisa-live-lead{color:#eadfce!important;max-width:72ch;line-height:1.75}
 body .section.alt,body .paper-section,body .orisa-live-body,body .dictionary-workspace,body .word-page{background:var(--ip-paper)!important}
 body .doc-article,body .orisa-live-article,body .word-card,body .orisa-publication-card{background:#fffdf9!important;box-shadow:0 5px 22px #402b1510!important;border:1px solid var(--ip-rule)!important;border-radius:12px!important}
-body .seo-article p,body .orisa-live-prose p,body .word-meaning{font:normal clamp(18px,1.4vw,21px)/1.8 Georgia,serif!important;color:#33291f!important;max-width:72ch;text-align:left}
-body .seo-article h2,body .orisa-live-chapter h2,body .section-heading-rich h2{font:normal clamp(26px,2.6vw,38px)/1.25 Georgia,serif!important;color:#312417}
+body .seo-article p,body .orisa-live-prose p,body .word-meaning{font:450 clamp(19px,1.4vw,21px)/1.65 var(--type)!important;color:#33291f!important;max-width:72ch;text-align:left}
+body .seo-article h2,body .orisa-live-chapter h2,body .section-heading-rich h2{font:normal clamp(26px,2.6vw,38px)/1.25 var(--type)!important;color:#312417}
 body .orisa-card-media{aspect-ratio:16/10;overflow:hidden}
 body .orisa-card-media img{width:100%;height:100%;object-fit:cover}
-body .browse-shell{font:16px/1.6 Arial,sans-serif}
+body .browse-shell{font:16px/1.6 var(--type)}
 body:has(.browse-shell){background:#faf6ee}
 body .browse-shell article{background:white;border:1px solid var(--ip-rule);padding:20px;border-radius:10px}
-body .browse-shell h2{font:normal 27px Georgia,serif}
+body .browse-shell h2{font:normal 27px var(--type)}
 body .browse-shell a{color:#704117}
 .ip-width{width:min(90%,1240px);margin:auto;position:relative}
 .ip-cover{position:relative;background:#101414;isolation:isolate;color:#fff8ec;overflow:hidden}
 .ip-cover .ip-art{position:absolute;right:0;top:0;width:65%;height:100%;object-fit:cover;object-position:center;z-index:-2}
 .ip-cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101414 35%,#101414e8 40%,transparent 69%),linear-gradient(0deg,#0a0b0cc9,transparent 26%)}
 .ip-intro{padding:clamp(58px,6vw,98px) 0;width:min(48%,580px)}
-.ip-label{font:700 12px Arial,sans-serif;color:var(--ip-gold);text-transform:uppercase;letter-spacing:.24em;display:flex;align-items:center;gap:14px}
+.ip-label{font:700 12px var(--type);color:var(--ip-gold);text-transform:uppercase;letter-spacing:.24em;display:flex;align-items:center;gap:14px}
 .ip-label:before{content:"";width:42px;height:1px;background:currentColor}
-.ip-intro h1{font:normal clamp(48px,6.15vw,90px)/1.01 Georgia,serif;letter-spacing:-.045em;margin:25px 0 20px;color:inherit}
+.ip-intro h1{font:normal clamp(48px,6.15vw,90px)/1.01 var(--type);letter-spacing:-.045em;margin:25px 0 20px;color:inherit}
 .ip-intro h1 em{color:#edbd77;font-weight:normal}
-.ip-intro p{font:normal clamp(16px,1.28vw,19px)/1.7 "Noto Sans",Arial,sans-serif;color:#efe7da;max-width:48ch;margin:0 0 30px}
+.ip-intro p{font:450 clamp(18px,1.42vw,21px)/1.45 var(--type);color:#efe7da;max-width:48ch;margin:0 0 30px}
 .ip-intro form{display:flex;align-items:center;gap:12px;background:#fffdf8;padding:6px 6px 6px 18px;border-radius:9px;max-width:510px;box-shadow:0 6px 22px #0003}
 .ip-intro form:focus-within{outline:3px solid #d6a156;outline-offset:4px}
 .ip-intro svg,.ip-topics svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;width:21px;color:#69421d;flex:none}
-.ip-intro input{background:none;border:0;box-shadow:none;min-width:0;flex:1;font:16px Arial,sans-serif;padding:0;color:#241c15}
-.ip-intro button{background:#efbd71;color:#211609;font:bold 15px Arial,sans-serif;padding:15px 25px;border-radius:5px;border:0;cursor:pointer}
+.ip-intro input{background:none;border:0;box-shadow:none;min-width:0;flex:1;font:16px var(--type);padding:0;color:#241c15}
+.ip-intro button{background:#efbd71;color:#211609;font:700 17px var(--type);padding:15px 25px;border-radius:5px;border:0;cursor:pointer}
 .ip-intro button:hover{background:#ffda97}
-.ip-samples,.ip-caption{display:flex;align-items:center;gap:18px;font:14px/1.5 "Noto Sans",Arial,sans-serif;color:#d6cfc3}
+.ip-samples,.ip-caption{display:flex;align-items:center;gap:18px;font:14px/1.5 var(--type);color:#d6cfc3}
 .ip-samples{margin-top:17px;flex-wrap:wrap}
 .ip-samples a{color:#f8dbac;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ceab7188}
 .ip-caption{position:absolute;bottom:28px;right:0;gap:9px;color:#ffefd7;text-shadow:0 1px 6px black}
 .ip-caption span{color:#ffc36b}
 .ip-shelf{background:var(--ip-paper);padding:48px 0 50px;border-bottom:1px solid var(--ip-rule)}
 .ip-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:25px}
-.ip-heading h2{margin:0;font:normal clamp(30px,3.1vw,46px)/1.15 Georgia,serif;letter-spacing:-.035em;color:#25201a}
-.ip-heading a{font:600 14px Arial,sans-serif;color:#774119}
+.ip-heading h2{margin:0;font:normal clamp(30px,3.1vw,46px)/1.15 var(--type);letter-spacing:-.035em;color:#25201a}
+.ip-heading a{font:600 14px var(--type);color:#774119}
 .ip-topics{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .ip-topics a{position:relative;display:flex;flex-direction:column;align-items:start;padding:26px;border-radius:10px;background:#fffdf9;border:1px solid var(--ip-rule);color:#211e18;transition:transform .2s,border-color .2s}
 .ip-topics a:hover{transform:translateY(-4px);border-color:#a56728}
-.ip-topics a:after{content:"↗";position:absolute;right:22px;top:21px;font:23px Arial;color:#936336}
+.ip-topics a:after{content:"↗";position:absolute;right:22px;top:21px;font:23px var(--type);color:#936336}
 .ip-topics svg{width:43px;height:43px;color:#a65327}
 .ip-topics a:nth-child(2) svg{color:#73601d}
 .ip-topics a:nth-child(3) svg{color:#235e56}
 .ip-topics a:nth-child(4) svg{color:#364f85}
-.ip-topics strong{font:normal clamp(23px,2vw,30px)/1.2 Georgia,serif;margin:20px 0 8px}
-.ip-topics span{font:15px/1.65 "Noto Sans",Arial,sans-serif;color:#645548}
+.ip-topics strong{font:normal clamp(23px,2vw,30px)/1.2 var(--type);margin:20px 0 8px}
+.ip-topics span{font:450 17px/1.4 var(--type);color:#645548}
 .ip-links{display:grid;gap:10px;padding:26px;background:#142322;color:#fbe6c4;border-radius:10px}
-.ip-links h3{font:26px Georgia,serif;color:#fff}
+.ip-links h3{font:26px var(--type);color:#fff}
 .ip-links a{padding:9px 0;border-bottom:1px solid #fff3;color:#fbe6c4}
 .ip-links a:hover,.ip-samples a:hover{color:white;text-decoration:underline}
 :focus-visible{outline:3px solid #bd7b30;outline-offset:4px}
@@ -108,7 +108,7 @@ body .doc-article,body .orisa-live-article{padding:19px!important}
 @media(prefers-reduced-motion:reduce){.ip-topics a:hover{transform:none}}
 .ip-figure{margin:24px 0}
 .ip-figure img{width:100%;height:auto;border-radius:10px}
-.ip-figure figcaption{font:14px/1.6 Arial,sans-serif;color:#695338;margin-top:7px}
+.ip-figure figcaption{font:14px/1.6 var(--type);color:#695338;margin-top:7px}
 .ip-contents{display:none}
 .ip-az{font-weight:bold;color:#593915!important;white-space:nowrap;padding:9px;background:#f4d39b;border-radius:6px}
 @media(max-width:980px){
@@ -127,23 +127,13 @@ body .ip-intro input::placeholder{color:#746859}
 @media(max-width:460px){body .ip-intro form{padding-left:12px}body .ip-intro svg{display:none}body .ip-intro input::placeholder{font-size:14px}}
 @media(max-width:350px){body .ip-intro input::placeholder{font-size:12px}body .site-header .brand-copy strong{font-size:14px!important}}
 
-/* Ponbele Display, locally served Yoruba adaptations of Fraunces. */
-@font-face{
-  font-family:"Ponbele Display";font-style:normal;font-weight:700;font-display:swap;
-  src:url("/assets/ponbele-display.woff2") format("woff2")
-}
-@font-face{
-  font-family:"Ponbele Display";font-style:italic;font-weight:700;font-display:swap;
-  src:url("/assets/ponbele-italic.woff2") format("woff2")
-}
-:root{--ponbele-type:"Ponbele Display","Noto Serif",Georgia,serif}
 body .site-header .brand-copy strong{
-  font-family:var(--ponbele-type)!important;letter-spacing:.045em;line-height:1.16!important
+  font-family:var(--type)!important;letter-spacing:.045em;line-height:1.16!important
 }
 body .ip-intro h1{
-  font:700 clamp(44px,6.35vw,88px)/1.02 var(--ponbele-type);letter-spacing:-.015em
+  font:800 clamp(42px,6.15vw,86px)/1.02 var(--type);letter-spacing:-.015em
 }
-body .ip-intro h1 em{font:italic 700 1.075em/1.05 var(--ponbele-type);letter-spacing:-.008em}
+body .ip-intro h1 em{font:800 1em/1.05 var(--type);letter-spacing:-.008em}
 body .ip-heading h2,body .ip-topics strong,body .ip-links h3,
 body .page-hero .page-title,body .dictionary-hero h1,body .orisa-live-hero .orisa-live-title,
 body .seo-article h2,body .orisa-live-chapter h2,body .section-heading-rich h2,
@@ -151,8 +141,8 @@ body .knowledge-house h2,body .knowledge-house h3,body .orisa-card-content h3,
 body .browse-shell h1,body .browse-shell h2,body .word-page .word-title,
 body .dictionary-main h2,body .dictionary-word-column h3 a,body .dictionary-tools-card h3,
 body .oogun-preview-card h3,body .rich-product-card h3{
-  font-family:var(--ponbele-type)!important;font-weight:700!important;
-  letter-spacing:0!important;line-height:1.24!important;overflow-wrap:anywhere
+  font-family:var(--type)!important;font-weight:800!important;
+  letter-spacing:-.015em!important;line-height:1.24!important;overflow-wrap:anywhere
 }
 body .ip-topics a{text-decoration:none}
 body .ip-topics a:focus-visible strong,body .ip-topics a:hover strong{
@@ -165,7 +155,33 @@ body .ip-topics a:nth-child(2) strong{color:#17513f}
 body .ip-topics a:nth-child(3) strong{color:#751b39}
 body .ip-topics a:nth-child(4) strong{color:#1c395c}
 @media(max-width:740px){
-  body .ip-intro h1{font-size:clamp(36px,12.7vw,68px)}
+  body .ip-intro h1{font-size:clamp(34px,12.4vw,66px)}
   body .ip-heading h2{font-size:clamp(23px,6.9vw,32px)}
   body .ip-topics a strong{font-size:clamp(21px,5.6vw,27px)}
+}
+
+body .site-header .brand-copy strong{font-size:21px!important;font-weight:800!important;letter-spacing:.025em}
+body .site-header .brand-copy small{font-size:10px;letter-spacing:.08em}
+body .site-header .nav-links a{letter-spacing:0}
+body .ip-intro h1,body .ip-intro h1 em{letter-spacing:-.03em}
+body .ip-intro input{font-size:17px}
+body .ip-intro button{line-height:1.15}
+body .ip-label{font-size:14px;letter-spacing:.17em}
+body .ip-samples,body .ip-caption{font-size:16px}
+body .ip-heading a{font-size:16px}
+body .ip-topics a strong{font-size:clamp(27px,2.25vw,34px)}
+body .ip-topics a>span:not(.artifact){font-weight:450}
+body .ip-intro p{max-width:46ch}
+body .dictionary-entry .meaning,body .word-context,body .browse-shell p{font-size:18px;line-height:1.55}
+body .page-hero .page-lead,body .orisa-live-lead{font-size:clamp(18px,1.4vw,21px);line-height:1.55}
+@media(max-width:1100px){
+  body .site-header .nav-links a{font-size:15px}
+  body .site-header .brand-copy strong{font-size:18px!important}
+}
+@media(max-width:740px){
+  body .ip-topics a strong{font-size:clamp(21px,5.6vw,27px)}
+  body .ip-topics a>span:not(.artifact){font-size:15px;line-height:1.38}
+  body .ip-samples{font-size:14px}
+  body .site-header .brand-copy strong{font-size:17px!important}
+  body .ip-intro input{font-size:16px}
 }

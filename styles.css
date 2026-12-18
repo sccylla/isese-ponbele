@@ -1,5 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Serif:wght@500;600;700;800&display=swap');
-
+@font-face{
+  font-family:"Baloo 2";
+  src:url("/assets/baloo-2-yo.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400 800;
+  font-display:swap;
+}
+:root{--type:"Baloo 2",sans-serif}
 :root{
   --black:#070301;
   --cocoa-950:#120704;
@@ -21,8 +27,8 @@
   --line:rgba(78,51,28,.20);
   --line-dark:rgba(232,190,103,.20);
   --danger:#e82828;
-  --display:'Noto Serif',Georgia,serif;
-  --body:'Noto Sans',Arial,sans-serif;
+  --display:var(--type);
+  --body:var(--type);
   --max:1240px;
   --shadow:0 12px 30px rgba(38,23,11,.12);
   --shadow-deep:0 24px 64px rgba(0,0,0,.28);
@@ -2028,7 +2034,7 @@ body{
   font-weight:900;
   line-height:1;
 }
-.social-dock a:nth-child(2) span{font-size:.82rem;font-family:Arial,sans-serif}
+.social-dock a:nth-child(2) span{font-size:.82rem;font-family:var(--type)}
 .social-dock a:nth-child(3) span{font-size:.62rem}
 .social-dock a b{
   position:absolute;
@@ -2241,7 +2247,7 @@ body{
   border-radius:7px;
   background:#efe1cb;
   color:#6d5339;
-  font:700 .58rem/1 system-ui,sans-serif;
+  font:700 .58rem/1 var(--type);
   letter-spacing:.04em;
 }
 .dictionary-hero-paths{
@@ -5569,3 +5575,7 @@ body.oogun-window-unfocused .secure-oogun-document{
   flex-wrap:wrap;
   gap:7px;
 }
+
+body,button,input,select,textarea,option,dialog,code,pre,kbd,samp{font-family:var(--type)}
+body{font-weight:450}
+button,input,select,textarea{font-weight:550}
