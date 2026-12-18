@@ -1,0 +1,20 @@
+.doc-article{min-width:0}
+.doc-article section[id]{scroll-margin-top:105px}
+.doc-article h3{font:700 1.28rem/1.35 var(--type);margin:1.6em 0 .4em;color:#753814}
+.doc-article .ifa-chart{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:8px;list-style:none;padding:0;margin:1.6rem 0}
+.ifa-chart li,.ifa-result{display:grid;place-items:center;align-content:center;text-align:center;gap:6px;padding:14px 2px;margin:0;border:1px solid #dfcdb6;border-radius:10px;background:#fcf4e5;color:#46250e;line-height:1.5}
+.ifa-chart svg,.ifa-result svg{color:#843714}
+.ifa-alt{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.ifa-pair{display:flex;flex-wrap:wrap;gap:16px;padding:clamp(12px,3vw,24px);background:#382319;border-radius:14px;color:#fff8ec;margin:1.5rem 0}
+.ifa-inputs,.ifa-result{flex:1 1 180px;min-width:0}
+.ifa-inputs label{display:block;color:#fff8ec;font-weight:600}
+.ifa-inputs select,.ifa-inputs button{display:block;width:100%;padding:8px 12px;font:inherit;font-size:1rem;border:0;border-radius:7px;color:#382319;background:#fffaf2;cursor:pointer;min-height:44px}
+.ifa-inputs select{margin:4px 0 12px}
+.ifa-inputs button{background:#f7c470;font-weight:bold}
+.ifa-inputs :focus-visible{outline:3px solid white;outline-offset:3px}
+.ifa-result svg{width:98px;height:auto}
+.ifa-result strong{font-size:1.25rem}
+.ifa-questions{padding-left:1.3rem;line-height:1.7}
+.ifa-questions li{margin-bottom:.8em}
+@media(min-width:981px){.doc-shell .doc-toc{max-height:calc(100vh - 110px);overflow:auto}}
+@media(max-width:540px){.doc-article .ifa-chart{grid-template-columns:repeat(2,minmax(0,1fr));font-size:.9rem}.ifa-chart strong{overflow-wrap:anywhere}}
