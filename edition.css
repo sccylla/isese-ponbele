@@ -185,3 +185,8 @@ body .page-hero .page-lead,body .orisa-live-lead{font-size:clamp(18px,1.4vw,21px
   body .site-header .brand-copy strong{font-size:17px!important}
   body .ip-intro input{font-size:16px}
 }
+
+/* Bronze emblem: square transparent art, fully visible at every viewport. */
+body .site-header .brand img,body.reference-home .site-header .brand img{width:64px!important;height:64px!important;flex:0 0 64px!important;object-fit:contain!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:0!important}
+body .site-footer .footer-brand img,body .site-footer.rich-footer .footer-brand img{width:78px;height:78px;object-fit:contain;border:0;border-radius:0;background:transparent;box-shadow:none}
+@media(max-width:740px){body .site-header .brand img,body.reference-home .site-header .brand img{width:48px!important;height:48px!important;flex-basis:48px!important}body .site-footer .footer-brand img,body .site-footer.rich-footer .footer-brand img{width:64px;height:64px}}
