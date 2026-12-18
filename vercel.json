@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/sitemap-formulas.xml",
+      "destination": "/api/releases?slug=sitemap"
+    },
+    {
+      "source": "/oogun/:slug",
+      "destination": "/api/releases?slug=:slug"
+    },
+    {
       "source": "/dictionary",
       "destination": "/api/dictionary"
     },

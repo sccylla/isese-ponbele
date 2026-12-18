@@ -10,7 +10,7 @@
   }catch(e){}
   const esc=v=>String(v??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
   const plain=v=>String(v??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-  const categoryOrder=["Health & Ìwòsàn","Protection","Wealth & Favour","Awíṣe & Command","Love & Attraction","Victory & Defence","Travel & Weather","General Oogun"];
+  const categoryOrder=["Adayeba","Health & Ìwòsàn","Protection","Wealth & Favour","Awíṣe & Command","Love & Attraction","Victory & Defence","Travel & Weather","General Oogun"];
   const categoryOf=x=>{
     const t=plain([x.title,x.titleEnglish,x.subtitle,x.preview,x.contentPreview,x.sourceName].join(" "));
     if(x.source==="iwosan2") return "Health & Ìwòsàn";
@@ -42,7 +42,9 @@
     }
     return mixed;
   };
-  C=mixEntries(C.map(x=>({...x,category:x.category||categoryOf(x)})));
+  const fresh=C.filter(x=>x.source==="scheduled");
+  C=[...fresh,...mixEntries(C.filter(x=>x.source!=="scheduled").map(x=>({...x,category:x.category||categoryOf(x)})))];
+  const linkFor=x=>x.source==="scheduled"?"/oogun/"+encodeURIComponent(x.slug):"oogun-document.html?id="+encodeURIComponent(x.id);
   const HOME_ORDER=[...C];
   const ARCHIVE_DATE="08 OCT 2026";
   const whatsappUrl=x=>"https://wa.me/2347047604452?text="+encodeURIComponent(
@@ -399,7 +401,7 @@
   const description=x=>(x.subtitle||x.titleEnglish||x.preview||"").replace(/^\(|\)$/g,"").trim();
   const purpose=x=>plain(description(x))===plain(x.title)?"":description(x);
   function excerpt(x){
-    const items=samples[x.id];
+    const items=x.sample||samples[x.id];
     if(!items) return '<div class="formula-sample"><strong>About this entry</strong><p>'+
       (x.restricted?'Description only. No preparation or usage is included.':'No separate materials list is available.')+'</p></div>';
     return `<div class="formula-sample"><strong>Selected materials</strong>
@@ -407,15 +409,15 @@
     </div>`;
   }
   function matches(x,query){
-    return !query || plain([x.title,x.titleEnglish,x.subtitle,x.preview,x.category,x.sourceName,...(samples[x.id]||[])].join(" ")).includes(query);
+    return !query || plain([x.title,x.titleEnglish,x.subtitle,x.preview,x.category,x.sourceName,...(x.sample||samples[x.id]||[])].join(" ")).includes(query);
   }
   const card=x=>`<article class="oogun-preview-card">
     <div class="oogun-card-top"><span class="oogun-date">${esc(x.archiveDate||ARCHIVE_DATE)}</span><span class="locked-pill">🔒 Paid access code required</span></div>
     <span class="oogun-category-pill">${esc(x.category||categoryOf(x))}</span>
-    <h3><a class="oogun-title-link" href="oogun-document.html?id=${encodeURIComponent(x.id)}">${esc(x.title)}</a></h3>
+    <h3><a class="oogun-title-link" href="${linkFor(x)}">${esc(x.title)}</a></h3>
     ${purpose(x)?`<p class="oogun-card-purpose">${esc(purpose(x))}</p>`:""}
     ${excerpt(x)}
-    <a class="text-link" href="oogun-document.html?id=${encodeURIComponent(x.id)}">Buy or enter access code →</a>
+    <a class="text-link" href="${linkFor(x)}">${x.source==="scheduled"?"View preview":"Buy or enter access code"} →</a>
   </article>`;
 
   const home=document.querySelector("#oogun-home-preview");
@@ -569,7 +571,15 @@
         });
       };
       let body="";
-      if(bilingual){
+      if(d.source==="scheduled"){
+        body=`<div class="oogun-formatted-document">
+          <header class="oogun-formula-heading"><h2 class="oogun-formula-title">${esc(d.title)}</h2>
+          <p class="oogun-formula-subtitle">${esc(d.subtitle)}</p></header>
+          <section class="oogun-material-section"><h3 class="oogun-material-heading">Materials needed:</h3>${materialList(d.materials)}</section>
+          ${d.sections.map(section=>`<section class="oogun-copy-section"><h3 class="oogun-section-heading">${esc(section.heading)}</h3>
+          <div class="oogun-source-text">${renderText(section.lines.join("\n"))}</div></section>`).join("")}
+        </div>`;
+      }else if(bilingual){
         body=`<div class="oogun-language-tabs" role="tablist" aria-label="Document language">
             <button class="active" type="button" data-oogun-lang="en">English</button>
             <button type="button" data-oogun-lang="yo">Yorùbá</button>
