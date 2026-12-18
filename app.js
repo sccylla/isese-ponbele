@@ -25,6 +25,7 @@
     if(!menuBtn || !nav) return;
     nav.classList.toggle('open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label',open?'Close navigation':'Open navigation');
     document.body.classList.toggle('menu-open', open);
   };
   menuBtn?.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
@@ -277,18 +278,27 @@
       return map[p]||p||'';
     };
 
+    // Normalize once, then rank exact and prefix matches ahead of mentions.
+    const searchIndex=rowsAll.map(row=>({
+      row,term:strip(row.term),
+      keys:[row.term,row.reading,...(row.aliases||[])].filter(Boolean).map(v=>strip(v)),
+      text:strip([row.term,row.reading,row.meaning,row.context,row.category,row.partOfSpeech,...(row.related||[]),...(row.aliases||[])].join(' '))
+    }));
     const draw=()=>{
       const query=strip((q?.value||'').trim());
-      const rows=rowsAll.filter(x=>{
-        const termNorm=strip(x.term);
-        const letterOk=!letter||termNorm.startsWith(letter.toLowerCase());
-        const catOk=category==='All'||(x.category||'General Yoruba')===category;
-        const hay=strip([x.term,x.reading,x.meaning,x.context,x.category,x.partOfSpeech,...(x.related||[]),...(x.aliases||[])].join(' '));
-        return letterOk&&catOk&&(!query||hay.includes(query));
-      });
+      const exact=[],prefix=[],other=[];
+      for(const {row,term,keys,text} of searchIndex){
+        if(letter&&!term.startsWith(letter.toLowerCase())) continue;
+        if(category!=='All'&&(row.category||'General Yoruba')!==category) continue;
+        if(!query) other.push(row);
+        else if(keys.includes(query)) exact.push(row);
+        else if(term.startsWith(query)) prefix.push(row);
+        else if(text.includes(query)) other.push(row);
+      }
+      const rows=[...exact,...prefix,...other];
 
       if(status){
-        if(query) status.textContent='Search results';
+        if(query) status.textContent=rows.length.toLocaleString()+' matching entries';
         else if(category!=='All') status.textContent=category;
         else if(letter) status.textContent='Words beginning with '+letter;
         else status.textContent='Browse all words';
@@ -352,6 +362,10 @@
     });
     more?.addEventListener('click',()=>{visible+=60;draw()});
     draw();
+    if(urlQ) root.scrollIntoView({block:'start'});
+    q?.addEventListener('keydown',e=>{
+      if(e.key==='Enter') root.scrollIntoView({block:'start'});
+    });
   }
 
   function renderStore(){
@@ -503,20 +517,6 @@
     };
     prev?.addEventListener('click', () => move(-1));
     next?.addEventListener('click', () => move(1));
-  });
-
-  // Lightweight newsletter interaction
-  $$('.subscribe-form').forEach(form => {
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const button = $('button', form);
-      const input = $('input[type="email"]', form);
-      if(!input?.value.trim()) return;
-      const old = button?.textContent;
-      if(button) button.textContent = 'Subscribed ✓';
-      form.classList.add('submitted');
-      setTimeout(() => { if(button) button.textContent = old || 'Subscribe →'; }, 2200);
-    });
   });
 
   function initSocialLinks(){

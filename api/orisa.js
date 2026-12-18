@@ -18,7 +18,7 @@ function socialIcons(){
 }
 function page(o){
   const url=SITE+'/orisa/'+encodeURIComponent(o.slug);
-  const title=o.name+': Yoruba Òrìṣà Documentary | Isese Ponbele';
+  const title=o.name+' — '+o.domains.slice(0,2).join(' and ')+' | Yoruba Òrìṣà';
   const desc=String(o.lead||'').slice(0,158);
   const chapters=o.chapters.map((ch,i)=>({
     id:ch.id||('chapter-'+(i+1)),
@@ -52,8 +52,8 @@ function page(o){
     '<title>'+esc(title)+'</title><meta name="description" content="'+esc(desc)+'"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'+
     '<link rel="canonical" href="'+esc(url)+'"><link rel="icon" type="image/webp" href="/assets/isese-ponbele-logo-polished.webp">'+
     '<link rel="stylesheet" href="/styles.css?v=20261009-live-doc-v2">'+
-    '<meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+esc(url)+'"><meta property="og:image" content="'+esc(o.image)+'">'+
-    '<script type="application/ld+json">'+jsonLd+'</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6737830482121192" crossorigin="anonymous"></script></head>'+
+    '<meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+esc(url)+'"><meta property="og:image" content="'+esc(o.image)+'">'+
+    '<script type="application/ld+json">'+jsonLd+'</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6737830482121192" crossorigin="anonymous"></script><link rel="stylesheet" href="/edition.css?v=1"></head>'+
     '<body data-page="orisa">'+
     '<header class="site-header"><div class="container nav">'+
       '<a class="brand" href="/" aria-label="Isese Ponbele home"><img src="/assets/isese-ponbele-logo-polished.webp" alt=""><span class="brand-copy"><strong>ISESE PONBELE</strong><small>Yoruba Traditional Knowledge House</small></span></a>'+
