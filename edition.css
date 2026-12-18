@@ -126,3 +126,46 @@ body .site-header .nav-links{margin-left:auto}
 body .ip-intro input::placeholder{color:#746859}
 @media(max-width:460px){body .ip-intro form{padding-left:12px}body .ip-intro svg{display:none}body .ip-intro input::placeholder{font-size:14px}}
 @media(max-width:350px){body .ip-intro input::placeholder{font-size:12px}body .site-header .brand-copy strong{font-size:14px!important}}
+
+/* Ponbele Display, locally served Yoruba adaptations of Fraunces. */
+@font-face{
+  font-family:"Ponbele Display";font-style:normal;font-weight:700;font-display:swap;
+  src:url("/assets/ponbele-display.woff2") format("woff2")
+}
+@font-face{
+  font-family:"Ponbele Display";font-style:italic;font-weight:700;font-display:swap;
+  src:url("/assets/ponbele-italic.woff2") format("woff2")
+}
+:root{--ponbele-type:"Ponbele Display","Noto Serif",Georgia,serif}
+body .site-header .brand-copy strong{
+  font-family:var(--ponbele-type)!important;letter-spacing:.045em;line-height:1.16!important
+}
+body .ip-intro h1{
+  font:700 clamp(44px,6.35vw,88px)/1.02 var(--ponbele-type);letter-spacing:-.015em
+}
+body .ip-intro h1 em{font:italic 700 1.075em/1.05 var(--ponbele-type);letter-spacing:-.008em}
+body .ip-heading h2,body .ip-topics strong,body .ip-links h3,
+body .page-hero .page-title,body .dictionary-hero h1,body .orisa-live-hero .orisa-live-title,
+body .seo-article h2,body .orisa-live-chapter h2,body .section-heading-rich h2,
+body .knowledge-house h2,body .knowledge-house h3,body .orisa-card-content h3,
+body .browse-shell h1,body .browse-shell h2,body .word-page .word-title,
+body .dictionary-main h2,body .dictionary-word-column h3 a,body .dictionary-tools-card h3,
+body .oogun-preview-card h3,body .rich-product-card h3{
+  font-family:var(--ponbele-type)!important;font-weight:700!important;
+  letter-spacing:0!important;line-height:1.24!important;overflow-wrap:anywhere
+}
+body .ip-topics a{text-decoration:none}
+body .ip-topics a:focus-visible strong,body .ip-topics a:hover strong{
+  text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1.5px;text-decoration-color:#bd7b30
+}
+body .ip-topics a strong{font-size:clamp(26px,2.15vw,33px)}
+body .ip-heading h2{font-size:clamp(29px,3vw,44px)}
+body .ip-topics a:nth-child(1) strong{color:#753614}
+body .ip-topics a:nth-child(2) strong{color:#17513f}
+body .ip-topics a:nth-child(3) strong{color:#751b39}
+body .ip-topics a:nth-child(4) strong{color:#1c395c}
+@media(max-width:740px){
+  body .ip-intro h1{font-size:clamp(36px,12.7vw,68px)}
+  body .ip-heading h2{font-size:clamp(23px,6.9vw,32px)}
+  body .ip-topics a strong{font-size:clamp(21px,5.6vw,27px)}
+}
