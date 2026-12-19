@@ -1,4 +1,4 @@
-const {previews,loadedCount}=require('../lib/releases.cjs');
+const {previews}=require('../lib/releases.cjs');
 const site='https://www.onisese.ng';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=x=>site+'/oogun/'+encodeURIComponent(x.slug);
@@ -30,10 +30,9 @@ module.exports=(req,res)=>{
   const canonical=item?url(item):site+'/oogun/latest';
   const related=rows.filter(x=>x!==item).slice(0,item?6:rows.length);
   const heading=item?detail(item):'<section class="oogun-library-hero"><div class="oogun-hero-inner"><div class="oogun-detail-brand"><img src="'+logo+'" width="56" height="56" alt="Isese Ponbele"><span>Òògùn &amp; Ìwòsàn</span></div><h1>Latest formulas</h1><p>Browse the newest additions to our traditional formula collection. Preview selected materials before purchasing access.</p><a class="oogun-hero-link" href="/oogun.html">Browse the full collection →</a></div></section>';
-  const list=related.length?'<section><div class="oogun-archive-heading"><h2>'+(item?'Explore more formulas':'New additions')+'</h2>'+(!item?'<span class="oogun-result-count">'+related.length+' entries</span>':'')+'</div><div class="oogun-preview-grid">'+related.map(card).join('')+'</div></section>':'';
+  const list=related.length?'<section><div class="oogun-archive-heading"><h2>'+(item?'Explore more formulas':'New additions')+'</h2>'+'</div><div class="oogun-preview-grid">'+related.map(card).join('')+'</div></section>':'';
   res.setHeader('Content-Type','text/html; charset=utf-8');
   res.setHeader('X-Robots-Tag','index, follow');
-  if(!item)res.setHeader('X-Library-Count',String(loadedCount()));
   res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#25170f">'+
   '<title>'+esc(title)+'</title><meta name="description" content="'+esc(description)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+esc(canonical)+'"><meta property="og:type" content="website"><meta property="og:url" content="'+esc(canonical)+'"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:image" content="'+site+'/assets/opon-ifa.webp">'+
   '<link rel="preload" href="/assets/baloo-2-yo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/styles.css?v=baloo-1"><link rel="stylesheet" href="/edition.css?v=baloo-1"><link rel="stylesheet" href="/formula-samples.css?v=heritage-2"><link rel="icon" href="'+logo+'" type="image/webp"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6737830482121192" crossorigin="anonymous"></script></head>'+

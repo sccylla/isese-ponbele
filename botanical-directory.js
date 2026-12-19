@@ -1,1 +1,32 @@
-(()=>{const s=document.querySelector('#heritage-search'),t=document.querySelector('#heritage-theme'),p=document.querySelector('#botanical-part'),count=document.querySelector('#heritage-count'),cards=[...document.querySelectorAll('#heritage-entries .bot-card')];if(!s||!t||!p||!count)return;const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();const data=cards.map(c=>[c,norm(c.textContent+' '+c.dataset.parts)]);const apply=()=>{let n=0,q=norm(s.value);for(const[c,hay]of data){const yes=(!q||q.split(/\s+/).every(w=>hay.includes(w)))&&(!t.value||c.dataset.theme===t.value)&&(!p.value||c.dataset.parts.split('|').includes(p.value));c.hidden=!yes;if(yes)n++;}count.textContent=n+' '+(n===1?'entry':'entries');};s.addEventListener('input',apply);t.addEventListener('change',apply);p.addEventListener('change',apply);const v=new URLSearchParams(location.search).get('part');if(v&&[...p.options].some(x=>x.value===v))p.value=v;apply();})();
+(() => {
+  const search = document.querySelector('#heritage-search');
+  const category = document.querySelector('#heritage-theme');
+  const part = document.querySelector('#botanical-part');
+  const status = document.querySelector('#heritage-count');
+  if (!search || !category || !part || !status) return;
+
+  const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const cards = Array.from(document.querySelectorAll('#heritage-entries .bot-card'), card => ({
+    card,
+    text: normalize(card.textContent + ' ' + card.dataset.parts),
+    parts: card.dataset.parts.split('|')
+  }));
+
+  function filter() {
+    const terms = normalize(search.value).split(/\s+/).filter(Boolean);
+    for (const {card, text, parts} of cards) {
+      const matchesSearch = terms.every(term => text.includes(term));
+      const matchesCategory = !category.value || card.dataset.theme === category.value;
+      const matchesPart = !part.value || parts.includes(part.value);
+      card.hidden = !(matchesSearch && matchesCategory && matchesPart);
+    }
+    status.textContent = cards.some(({card}) => !card.hidden) ? '' : 'No matching plants.';
+  }
+
+  search.addEventListener('input', filter);
+  category.addEventListener('change', filter);
+  part.addEventListener('change', filter);
+  const initialPart = new URLSearchParams(location.search).get('part');
+  if (Array.from(part.options).some(option => option.value === initialPart)) part.value = initialPart;
+  filter();
+})();

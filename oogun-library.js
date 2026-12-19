@@ -452,7 +452,7 @@
     const draw=()=>{
       const q=plain(search?.value).trim();
       const rows=C.filter(x=>(category==="all"||x.category===category)&&matches(x,q));
-      const count=document.getElementById("oogun-result-count");if(count)count.textContent=`${rows.length} ${rows.length===1?"entry":"entries"}`;
+
       list.innerHTML=rows.map(card).join("")||'<p class="oogun-empty" role="status">No matching formulas.</p>';
     };
     search?.addEventListener("input",draw);

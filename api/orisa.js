@@ -72,7 +72,6 @@ function page(o){
         '<div class="orisa-live-meta">'+
           '<div><small>Classification</small><strong>'+esc(o.classification)+'</strong></div>'+
           '<div><small>Core themes</small><strong>'+esc(themes)+'</strong></div>'+
-          '<div><small>Chapters</small><strong>'+chapters.length+' chapters</strong></div>'+
         '</div>'+
       '</div></section>'+
       '<section class="orisa-live-body"><div class="container orisa-live-layout">'+

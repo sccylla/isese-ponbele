@@ -205,7 +205,6 @@
     const root=$('#oogun-list'); if(!root) return;
     const q=$('#oogun-search');
     const chips=$$('#oogun-filters .chip');
-    const count=$('#oogun-count');
     let cat='All';
     const draw=()=>{
       const query=(q?.value||'').trim().toLowerCase();
@@ -214,7 +213,6 @@
         const qOk=!query||[x.name,x.cat,x.summary].join(' ').toLowerCase().includes(query);
         return catOk&&qOk;
       });
-      if(count) count.textContent=`${rows.length} archive ${rows.length===1?'entry':'entries'}`;
       root.innerHTML=rows.length?rows.map(x=>`<article class="archive-row">
         <small>${esc(x.cat)}</small><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p>
       </article>`).join(''):`<div class="empty-state">No archive entries match this search.</div>`;
@@ -298,7 +296,7 @@
       const rows=[...exact,...prefix,...other];
 
       if(status){
-        if(query) status.textContent=rows.length.toLocaleString()+' matching entries';
+        if(query) status.textContent=rows.length ? 'Search results' : '';
         else if(category!=='All') status.textContent=category;
         else if(letter) status.textContent='Words beginning with '+letter;
         else status.textContent='Browse all words';
