@@ -1,2 +1,200 @@
-/* Yoruba botanical encyclopedia */
-body.botanical{background:#f5f4eb;color:#23362a;font-family:inherit}.botanical .heritage-nav,.botanical .heritage-foot{background:#152b20}.botanical .heritage-wrap{max-width:1200px}.botanical .heritage-crumb{font-size:.87rem;color:#55685a;line-height:1.65;margin:8px 0 20px}.botanical .heritage-crumb a{color:#285038;text-underline-offset:3px}.bot-hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#132c20 0%,#214936 60%,#3f6144 100%);border:1px solid #294b35;color:#fff;border-radius:24px;padding:clamp(30px,6vw,76px);margin:12px 0 28px;box-shadow:0 16px 40px #172f201a}.bot-hero:after{content:"";position:absolute;pointer-events:none;inset:0 0 0 68%;background:repeating-radial-gradient(ellipse at right bottom,transparent 0 38px,#b8c79815 39px 40px,transparent 41px 73px);opacity:.7}.bot-hero>div{position:relative;z-index:1;max-width:850px}.bot-kicker{margin:0 0 14px!important;font-weight:700;color:#d8d8aa!important;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem!important}.bot-hero h1{font-family:Georgia,serif!important;color:#fff!important;margin:0 0 18px;font-size:clamp(2.3rem,5vw,4.7rem);line-height:1.04;font-weight:500;letter-spacing:-.035em}.bot-hero p{color:#f0f3e5;font-size:clamp(1rem,2vw,1.2rem);max-width:70ch;line-height:1.7}.bot-stats{display:flex;flex-wrap:wrap;gap:20px 34px;margin:30px 0}.bot-stats span{display:flex;gap:7px;align-items:baseline;color:#dce6d1;font-size:.92rem}.bot-stats strong{font-family:Georgia,serif;color:white;font-size:1.9rem}.bot-button{display:inline-block;color:#203427!important;text-decoration:none!important;background:#e4d8ab;border:1px solid #e4d8ab;padding:13px 21px;border-radius:8px;font-weight:700;line-height:1.3}.bot-button:hover{background:#fff5d4}.bot-guide{display:grid;grid-template-columns:minmax(0,2fr) minmax(220px,1fr);gap:36px;background:#fffef8;border:1px solid #d9dfcd;border-radius:18px;padding:clamp(22px,4vw,36px);margin:22px 0}.bot-guide-single{grid-template-columns:1fr}.bot-guide h2,.bot-document h2,.bot-facts h2,.bot-heading,.bot-notes h2,.bot-related h2{font-family:Georgia,serif!important;color:#223f2c!important;font-size:clamp(1.45rem,2.5vw,2rem);font-weight:500;line-height:1.2;margin:0 0 14px}.bot-guide p,.bot-document p,.bot-notes p{color:#354b3b;font-size:1.03rem;line-height:1.8;margin:12px 0 18px}.bot-guide aside{border-left:1px solid #dce3d5;padding-left:26px}.bot-guide dl,.bot-facts dl{margin:0}.bot-guide dt,.bot-facts dt{font-size:.79rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#51694e;margin:12px 0 4px}.bot-guide dd,.bot-facts dd{margin:0 0 12px;color:#203a27;font-size:1.04rem}.bot-guide details{padding:13px 0;border-top:1px solid #dce3d5}.bot-guide summary{font-weight:700;cursor:pointer}.bot-heading{margin-top:44px}.botanical .heritage-filter input,.botanical .heritage-filter select{border-color:#a9b8a1;color:#203a27;background:#fffef9}.bot-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}.botanical .bot-card{position:relative;display:flex;flex-direction:column;gap:3px;border-radius:15px;border:1px solid #d5ddcc;background:#fffef8;padding:24px;transition:transform .18s,box-shadow .18s,border-color .18s;box-shadow:0 5px 18px #24392508}.bot-card:hover,.bot-card:focus-within{border-color:#66865c;transform:translateY(-3px);box-shadow:0 12px 30px #213d2513}.bot-card .heritage-theme{color:#5c7454;font-size:.79rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase}.bot-card h2{margin:7px 0 3px;font-family:Georgia,serif!important;font-size:1.7rem;color:#1b4027;line-height:1.1}.bot-card h2 a{text-decoration:none;color:inherit}.bot-card h2 a:after{content:"";position:absolute;inset:0;z-index:1;border-radius:15px}.bot-card h2 a:focus-visible{outline:0}.bot-card:focus-within{outline:3px solid #a88a43;outline-offset:3px}.bot-card p{margin:4px 0}.bot-common{color:#1f3928;font-weight:700}.bot-latin{color:#567249;font-size:.92rem;overflow-wrap:anywhere}.bot-card-summary{color:#465a4a;font-size:.95rem;line-height:1.55!important;margin:11px 0!important}.bot-read{margin-top:auto;padding:15px 0 0;color:#2c6440;font-weight:700;display:flex;justify-content:space-between;border-top:1px solid #e1e7d9;font-size:.9rem}.bot-profile-hero h1{font-size:clamp(2.9rem,8vw,5.3rem)}.bot-profile-hero .bot-subtitle{font-size:1.45rem;font-weight:700;margin:5px 0}.bot-profile-hero .bot-scientific{font-size:1.2rem;color:#d1dec5;margin:0 0 24px}.bot-profile-hero .bot-alias{font-size:.95rem}.bot-profile-layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(240px,1fr);gap:24px;align-items:start}.bot-document,.bot-facts,.bot-notes{background:#fffef8;border:1px solid #d9dfcd;border-radius:18px;padding:clamp(22px,4vw,40px)}.bot-document h2:not(:first-child){margin-top:32px;padding-top:25px;border-top:1px solid #dce3d5}.bot-facts{padding:26px}.bot-facts dd{border-bottom:1px solid #e2e7dc;padding-bottom:13px;overflow-wrap:anywhere}.bot-record{font-size:.85rem!important;color:#52684e!important;border-top:1px solid #dce3d5;padding-top:17px}.bot-record a{color:#285438;text-underline-offset:3px}.bot-notes{margin-top:40px}.bot-notes li{line-height:1.75;margin:8px 0}.bot-related{margin:40px 0 0}.botanical .heritage-related a{color:#285438;border-color:#d2dfc9}.botanical .heritage-entry[hidden]{display:none!important}@media(max-width:720px){.bot-guide,.bot-profile-layout{grid-template-columns:1fr}.bot-guide aside{border-left:0;border-top:1px solid #dce3d5;padding:22px 0 0}.bot-hero{border-radius:16px}.bot-stats{gap:12px 20px}.bot-grid{gap:13px}.botanical .bot-card{padding:20px}}@media(prefers-reduced-motion:reduce){.bot-card{transition:none}}
+/* Isese Ponbele · botanical field library */
+body.botanical {
+  --bot-ink:#173a28; --bot-deep:#102d20; --bot-leaf:#35623c;
+  --bot-muted:#526b50; --bot-paper:#f5f5eb; --bot-white:#fffef8;
+  --bot-border:#dce2cf; --bot-gold:#d8ac63;
+  background:#f5f5eb; color:var(--bot-ink); min-height:100vh;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  -webkit-font-smoothing:antialiased;
+}
+.botanical *, .botanical *::before,.botanical *::after{box-sizing:border-box}
+.botanical .heritage-nav{background:#102d20; padding:13px max(24px,calc((100% - 1320px)/2));border-bottom:1px solid #ffffff20;position:relative;gap:18px}
+.botanical .heritage-brand {color:#f8f7df;letter-spacing:.065em}
+.botanical .heritage-brand strong{font-family:Georgia,serif!important;font-size:1rem}
+.botanical .heritage-nav nav {font-size:.9rem;gap:25px}
+.botanical .heritage-nav nav a{color:#eff2df;font-family:Georgia,serif!important}
+.botanical .heritage-nav nav a:hover{color:#dfc184;text-decoration:underline;text-underline-offset:6px}
+.botanical .heritage-foot{background:var(--bot-deep);color:#e4e8d5}
+.botanical .heritage-wrap{max-width:1380px;margin:auto;padding:20px 30px 64px}
+.botanical .heritage-crumb{font-size:.82rem;font-weight:normal;color:#63775c;line-height:1.8;margin:4px 0 17px}
+.botanical .heritage-crumb a{color:#2c5637;text-underline-offset:4px}
+.botanical .bot-hero {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+  min-height:465px; padding:clamp(30px,5vw,76px); margin:0 0 36px; border:1px solid #1f482e;
+  border-radius:18px; background:#153c27 url('/assets/botanical-canopy.webp') center 54%/cover no-repeat;
+  box-shadow:0 18px 50px #1c452219;
+}
+.botanical .bot-hero::before{
+  position:absolute;z-index:-1;inset:0;content:"";
+  background:linear-gradient(90deg,rgba(6,28,17,.96) 0%,rgba(8,34,21,.88) 29%,rgba(11,36,22,.74) 49%,rgba(10,25,13,.12) 80%);
+}
+.botanical .bot-hero::after{display:none}
+.botanical .bot-hero>div{max-width:760px;position:relative;z-index:1}
+.botanical .bot-kicker{
+  display:flex;align-items:center;gap:12px;font-family:inherit!important;
+  text-transform:uppercase;letter-spacing:.16em;font-size:.76rem!important;font-weight:700;
+  color:#f2dca4!important;margin:0 0 21px!important
+}
+.botanical .bot-kicker::before{content:"";width:11px;height:20px;border-radius:100% 0 100% 0;transform:rotate(-27deg);background:#a6bc70;box-shadow:0 0 0 1px #e0e4b128}
+.botanical .bot-hero h1 {
+  margin:0 0 19px; max-width:780px; color:#fffdf0!important;
+  font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(2.6rem,4.9vw,4.75rem);
+  letter-spacing:-.052em;line-height:1.05;font-weight:500;text-wrap:balance;text-shadow:0 2px 12px #0002
+}
+.botanical .bot-hero p{font-size:clamp(1rem,1.3vw,1.15rem);color:#eef2dd;line-height:1.7;max-width:62ch;margin:0}
+.botanical .bot-stats{border-top:1px solid #f3f3d650;display:flex;gap:24px 40px;flex-wrap:wrap;max-width:660px;margin:27px 0;padding-top:20px}
+.botanical .bot-stats span{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:#e4ead5}
+.botanical .bot-stats strong{color:#fffae9;font-size:2rem;line-height:1.05;font-weight:400;font-family:Georgia,serif!important}
+.botanical .bot-button {
+  display:inline-flex;align-items:center;gap:12px;padding:13px 22px;border-radius:6px;border:1px solid #ece0b4;
+  color:#1f3b27!important;background:#f3e7bc;font-weight:700;font-family:Georgia,serif!important;text-decoration:none!important;
+  font-size:.92rem;box-shadow:0 4px 16px #101c202b;transition:background .18s,transform .18s
+}
+.botanical .bot-button:hover{background:#fff6d9;transform:translateY(-2px)}
+.botanical .bot-button:focus-visible,.botanical a:focus-visible,.botanical button:focus-visible{outline:3px solid #9b792d;outline-offset:3px}
+.botanical #plant-directory{scroll-margin-top:24px}
+.botanical .bot-directory-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:0 0 15px}
+.botanical .bot-directory-head>div{flex:1}
+.botanical .bot-heading,.botanical .bot-guide h2,.botanical .bot-document h2,.botanical .bot-facts h2,.botanical .bot-notes h2,.botanical .bot-related h2{
+  color:var(--bot-ink)!important;font-family:Georgia,serif!important;font-weight:500;
+  font-size:clamp(1.65rem,2.6vw,2.65rem);line-height:1.17;margin:0 0 12px;letter-spacing:-.035em
+}
+.botanical .bot-directory-head p{color:var(--bot-muted);line-height:1.65;margin:0;font-size:1rem}
+.botanical .heritage-filter{align-items:flex-end;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px;margin:0 0 15px;padding:18px 22px;background:#fffef9;border:1px solid var(--bot-border);border-radius:12px;box-shadow:0 3px 12px #25381d07}
+.botanical .heritage-filter label{min-width:0;gap:7px;font-size:.76rem;color:#315237;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.botanical .heritage-filter input,.botanical .heritage-filter select{
+  appearance:auto;border:1px solid #b3c0a7;border-radius:7px;min-height:48px;
+  padding:11px 13px;background:#f8f9ef!important;color:var(--bot-ink);font-family:Georgia,serif!important;
+  font-size:1rem;letter-spacing:0;box-shadow:none
+}
+.botanical .heritage-filter input:focus,.botanical .heritage-filter select:focus{outline:2px solid #739257;outline-offset:2px}
+.botanical #heritage-count{color:#567451;font-size:.85rem;margin:12px 0 16px;font-weight:700}
+.botanical .bot-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch}
+.botanical [data-theme="Traditional herbs and shrubs"],.botanical [data-theme="Vegetables and greens"],.botanical [data-theme="Wrapping leaves"],.botanical [data-theme="Succulents"]{--bot-picture:url('/assets/botanical-category-0.webp')}
+.botanical [data-theme="Trees and shrubs"],.botanical [data-theme="Nuts and seeds"],.botanical [data-theme="Fibre crops"]{--bot-picture:url('/assets/botanical-category-1.webp')}
+.botanical [data-theme="Aromatic herbs"],.botanical [data-theme="Spices and aromatic fruits"]{--bot-picture:url('/assets/botanical-category-2.webp')}
+.botanical [data-theme="Climbers and vines"]{--bot-picture:url('/assets/botanical-category-3.webp')}
+.botanical [data-theme="Food and farm crops"],.botanical [data-theme="Fruit trees"],.botanical [data-theme="Palms"]{--bot-picture:url('/assets/botanical-category-4.webp')}
+.botanical [data-theme="Aquatic plants"]{--bot-picture:url('/assets/botanical-category-5.webp')}
+.botanical .bot-card{
+  --bot-picture:url('/assets/botanical-category-0.webp'); position:relative;display:flex;flex-direction:column;
+  padding:0;border:1px solid #d9e0ce;border-radius:12px;background:#fffef9;overflow:hidden;
+  box-shadow:0 5px 16px #173b240b;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.botanical .bot-card::before{
+  content:"";display:block;flex:none;height:124px;
+  background-image:linear-gradient(0deg,rgba(11,42,27,.34),transparent 55%),var(--bot-picture);
+  background-position:center,center 54%;background-size:cover;background-repeat:no-repeat;isolation:isolate
+}
+/* Specific categories override the default foliage. */
+.botanical .bot-card[data-theme="Trees and shrubs"],.botanical .bot-card[data-theme="Nuts and seeds"],.botanical .bot-card[data-theme="Fibre crops"]{--bot-picture:url('/assets/botanical-category-1.webp')}
+.botanical .bot-card[data-theme="Aromatic herbs"],.botanical .bot-card[data-theme="Spices and aromatic fruits"]{--bot-picture:url('/assets/botanical-category-2.webp')}
+.botanical .bot-card[data-theme="Climbers and vines"]{--bot-picture:url('/assets/botanical-category-3.webp')}
+.botanical .bot-card[data-theme="Food and farm crops"],.botanical .bot-card[data-theme="Fruit trees"],.botanical .bot-card[data-theme="Palms"]{--bot-picture:url('/assets/botanical-category-4.webp')}
+.botanical .bot-card[data-theme="Aquatic plants"]{--bot-picture:url('/assets/botanical-category-5.webp')}
+.botanical .bot-card:hover,.botanical .bot-card:focus-within{border-color:#83a16b;box-shadow:0 14px 30px #15392220;transform:translateY(-4px)}
+.botanical .bot-card .heritage-theme{
+  position:absolute;top:96px;left:12px;right:auto;max-width:calc(100% - 24px);
+  color:#fffdf2!important;background:#153d27ed;border:1px solid #ffffff32;border-radius:4px;
+  padding:5px 8px;font-size:.68rem;font-weight:700;line-height:1.15;letter-spacing:.03em;text-transform:uppercase
+}
+.botanical .bot-card h2{
+  color:#20472c!important;font-family:Georgia,serif!important;font-weight:500;
+  font-size:1.61rem;line-height:1.15;letter-spacing:-.035em;margin:18px 18px 7px;overflow-wrap:anywhere
+}
+.botanical .bot-card h2 a{color:inherit;text-decoration:none}
+.botanical .bot-card h2 a::after{position:absolute;inset:0;content:"";z-index:2;border-radius:12px}
+.botanical .bot-card:focus-within{outline:3px solid #9a854c;outline-offset:3px}
+.botanical .bot-card h2 a:focus-visible{outline:none}
+.botanical .bot-card p{margin:0 18px 6px}
+.botanical .bot-card .bot-common{color:#4e6346;font-weight:700;font-size:.91rem;line-height:1.3}
+.botanical .bot-card .bot-latin{font-size:.85rem;color:#678159;line-height:1.45;overflow-wrap:anywhere}
+.botanical .bot-card .bot-card-summary{color:#435646;font-size:.88rem;line-height:1.6;margin:10px 18px 20px}
+.botanical .bot-card .bot-read{
+  display:flex;align-items:center;justify-content:space-between;margin:auto 18px 0;padding:13px 0 15px;border-top:1px solid #e1e5d7;color:#2d5b34;
+  font-weight:700;font-size:.84rem;line-height:1.2;gap:8px
+}
+.botanical .bot-card .bot-read span{font-size:1rem;line-height:1;width:30px;height:30px;border:1px solid #c4d3b8;border-radius:50%;display:grid;place-items:center;background:#f0f5e6;transition:background .18s,color .18s;flex:none}
+.botanical .bot-card:hover .bot-read span{color:#fff;background:#35623c;border-color:#35623c}
+.botanical .heritage-entry[hidden]{display:none!important}
+.botanical .bot-image-note{font-size:.77rem;color:#61765d;margin:13px 0 28px;line-height:1.5}
+.botanical .bot-guide{
+  display:grid;grid-template-columns:minmax(0,2fr) minmax(230px,1fr);gap:35px;margin:24px 0;
+  padding:clamp(25px,4vw,42px);background:#fffef8;border:1px solid var(--bot-border);border-radius:15px
+}
+.botanical .bot-guide-single{grid-template-columns:minmax(0,1fr)}
+.botanical .bot-guide p,.botanical .bot-document p,.botanical .bot-notes p{font-size:1.05rem;color:#314e36;line-height:1.83;margin:10px 0 18px}
+.botanical .bot-guide aside{border-left:1px solid #d7dfcd;padding-left:26px}
+.botanical .bot-guide aside h2{font-size:1.8rem}
+.botanical .bot-guide dl,.botanical .bot-facts dl{margin:0}
+.botanical .bot-guide dt,.botanical .bot-facts dt{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;font-weight:700;color:#5b7453;margin:13px 0 5px}
+.botanical .bot-guide dd,.botanical .bot-facts dd{color:#20472d;margin:0 0 12px;line-height:1.6;font-size:1.04rem;overflow-wrap:anywhere}
+.botanical .bot-guide details{border-top:1px solid #dee5d3;padding:13px 0}
+.botanical .bot-guide summary{cursor:pointer;color:#294c30;font-weight:700}
+.botanical .bot-notes{margin-top:28px;border:1px solid var(--bot-border);background:#fffef8;border-radius:15px;padding:clamp(25px,4vw,42px)}
+.botanical .bot-notes li{line-height:1.7;color:#456344;margin:8px 0}
+.botanical .heritage-related{margin-top:30px}
+.botanical .heritage-related a{color:#244d2d;border:1px solid #c9d6bf;background:#fffef8}
+/* Independent botanical profiles */
+.botanical .bot-profile .bot-profile-hero{
+  --bot-picture:url('/assets/botanical-category-0.webp');
+  min-height:360px;margin-bottom:12px;padding:clamp(28px,5vw,65px);
+  background:#183e28;
+}
+.botanical .bot-profile-hero[data-theme="Trees and shrubs"],.botanical .bot-profile-hero[data-theme="Nuts and seeds"],.botanical .bot-profile-hero[data-theme="Fibre crops"]{--bot-picture:url('/assets/botanical-category-1.webp')}
+.botanical .bot-profile-hero[data-theme="Aromatic herbs"],.botanical .bot-profile-hero[data-theme="Spices and aromatic fruits"]{--bot-picture:url('/assets/botanical-category-2.webp')}
+.botanical .bot-profile-hero[data-theme="Climbers and vines"]{--bot-picture:url('/assets/botanical-category-3.webp')}
+.botanical .bot-profile-hero[data-theme="Food and farm crops"],.botanical .bot-profile-hero[data-theme="Fruit trees"],.botanical .bot-profile-hero[data-theme="Palms"]{--bot-picture:url('/assets/botanical-category-4.webp')}
+.botanical .bot-profile-hero[data-theme="Aquatic plants"]{--bot-picture:url('/assets/botanical-category-5.webp')}
+.botanical .bot-profile .bot-profile-hero::before{background:linear-gradient(90deg,#153b26 0%,#153b26 30%,#153b26e6 48%,#153b2680 70%,#153b260a 100%),var(--bot-picture) right center/auto 120% no-repeat;z-index:-1;opacity:1}
+.botanical .bot-profile-hero h1{font-size:clamp(2.75rem,6.1vw,5.25rem);line-height:1;max-width:68%;text-wrap:initial;overflow-wrap:anywhere}
+.botanical .bot-profile-hero .bot-subtitle{font-size:1.35rem;color:#f5f3df;font-weight:700;margin:0 0 8px}
+.botanical .bot-profile-hero .bot-scientific{font-size:1.1rem;color:#d5e5c8;margin:0 0 24px}
+.botanical .bot-profile-hero .bot-alias{font-size:.93rem;margin:0 0 18px}
+.botanical .bot-profile .bot-image-note{margin:0 4px 22px;text-align:right}
+.botanical .bot-profile-layout{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(250px,1fr);gap:24px;align-items:start}
+.botanical .bot-document,.botanical .bot-facts{background:#fffef8;border:1px solid var(--bot-border);border-radius:15px;padding:clamp(24px,4vw,40px);box-shadow:0 6px 21px #2447260a}
+.botanical .bot-document h2{font-size:clamp(1.55rem,2.6vw,2.15rem)}
+.botanical .bot-document h2:not(:first-child){border-top:1px solid #e3e8d9;margin:27px 0 13px;padding-top:27px}
+.botanical .bot-facts{background:#e8efdc;border-color:#cad9be;padding:26px}
+.botanical .bot-facts h2{font-size:1.7rem;margin-bottom:18px}
+.botanical .bot-facts dd{border-bottom:1px solid #cfdcc6;padding-bottom:11px}
+.botanical .bot-facts dd:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.botanical .bot-record{border-top:1px solid #dde3d2;padding-top:17px;font-size:.84rem!important;color:#687c5d!important}
+.botanical .bot-record a{color:#315f38;text-underline-offset:4px}
+.botanical .bot-related{margin-top:44px}
+.botanical .bot-related h2{margin-bottom:20px}
+@media(max-width:1130px){.botanical .bot-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.botanical .heritage-wrap{padding-inline:23px}}
+@media(max-width:780px){
+  .botanical .heritage-wrap{padding:17px 15px 45px}.botanical .heritage-nav{padding:10px 16px;gap:10px}.botanical .heritage-nav nav{gap:15px;font-size:.83rem}
+  .botanical .bot-hero{min-height:420px;padding:32px 25px;background-position:62% 45%;border-radius:13px}
+  .botanical .bot-hero::before{background:linear-gradient(90deg,#0b291be8 0%,#0b291bc7 50%,#0b291b67 100%)}
+  .botanical .bot-hero h1{font-size:clamp(2.4rem,6.8vw,3.6rem)}
+  .botanical .bot-stats{gap:20px 28px;margin:22px 0}.botanical .bot-stats strong{font-size:1.75rem}
+  .botanical .bot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .botanical .heritage-filter{padding:14px;gap:11px}
+  .botanical .bot-guide,.botanical .bot-profile-layout{grid-template-columns:1fr}
+  .botanical .bot-guide aside{border-left:0;border-top:1px solid #d7dfcd;padding:20px 0 0}
+  .botanical .bot-profile .bot-profile-hero{min-height:320px;padding:30px 25px}
+  .botanical .bot-profile .bot-profile-hero::before{background:linear-gradient(90deg,#153b26 0%,#153b26e5 30%,#153b26ab 55%,#153b2660 100%),var(--bot-picture) right center/cover no-repeat}
+  .botanical .bot-profile-hero h1{max-width:100%;font-size:clamp(2.5rem,8vw,4.1rem)}
+}
+@media(max-width:490px){
+  .botanical .heritage-wrap{padding-inline:12px}.botanical .bot-hero{min-height:0;padding:28px 20px;margin-bottom:27px}
+  .botanical .bot-kicker{font-size:.65rem!important;margin-bottom:16px!important}
+  .botanical .bot-hero h1{font-size:2.5rem;line-height:1.04}
+  .botanical .bot-hero p{font-size:.95rem;line-height:1.65}
+  .botanical .bot-stats{gap:12px;justify-content:space-between;padding-top:16px}.botanical .bot-stats span{font-size:.65rem;max-width:30%}.botanical .bot-stats strong{font-size:1.65rem}
+  .botanical .bot-directory-head{display:block}.botanical .heritage-filter{grid-template-columns:1fr}
+  .botanical .bot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .botanical .bot-card::before{height:93px}
+  .botanical .bot-card .heritage-theme{left:7px;top:69px;max-width:calc(100% - 14px);font-size:.58rem;padding:4px 6px}
+  .botanical .bot-card h2{font-size:1.24rem;margin:13px 11px 6px}
+  .botanical .bot-card p{margin-inline:11px}.botanical .bot-card .bot-common{font-size:.81rem}.botanical .bot-card .bot-latin{font-size:.74rem}
+  .botanical .bot-card .bot-card-summary{margin:7px 11px 13px;font-size:.78rem;line-height:1.45}
+  .botanical .bot-card .bot-read{margin-inline:11px;font-size:.75rem;gap:2px;padding:10px 0}
+  .botanical .bot-card .bot-read span{height:23px;width:23px;font-size:.82rem}
+  .botanical .bot-profile .bot-profile-hero{min-height:300px;padding:27px 20px}.botanical .bot-profile-hero h1{font-size:3rem}
+}
+@media(prefers-reduced-motion:reduce){.botanical .bot-card,.botanical .bot-read span,.botanical .bot-button{transition:none}}
+.botanical .bot-guide-link{color:#345d36;text-decoration:none;font-size:.88rem;font-weight:700;border-bottom:1px solid #aebc9e;padding-bottom:4px;white-space:nowrap}.botanical .bot-guide-link:hover{color:#15351d;border-color:#345d36}.botanical .bot-list-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:7px 0 17px}.botanical .bot-list-meta #heritage-count,.botanical .bot-list-meta .bot-image-note{margin:0}.botanical #botanical-guide{scroll-margin-top:30px}@media(max-width:490px){.botanical .bot-guide-link{display:inline-block;margin-top:9px}.botanical .bot-list-meta{gap:6px;margin-bottom:12px}.botanical .bot-list-meta .bot-image-note{font-size:.7rem}}
