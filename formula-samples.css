@@ -1,19 +1,99 @@
-.oogun-preview-card .oogun-card-purpose{font-size:14px;line-height:1.4;min-height:0;color:#604630}
-.formula-sample{
-  margin:4px 0 16px;padding:14px 16px;border-radius:9px;border-left:3px solid #bb802e;
-  background:linear-gradient(110deg,#f1e4c9,#faf2e2);overflow-wrap:anywhere
-}
-.formula-sample strong{display:block;font-size:12px;line-height:1.3;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:#794711}
-.formula-sample p,.oogun-preview-card .formula-sample p{
-  margin:5px 0 0;min-height:0;font-size:17px;font-weight:600;line-height:1.36;color:#342613
-}
-.protected-document .formula-sample{margin-top:22px}
-.protected-document .formula-sample p{font-size:19px}
-.oogun-preview-card a.text-link{font-size:15px;color:#764011}
-.oogun-preview-card .locked-pill,.oogun-preview-card .oogun-category-pill{font-size:12px}
 
-.oogun-card-top{flex-wrap:wrap}
-.oogun-preview-card .locked-pill{padding:5px 10px;line-height:1.4}
-.formula-sample ul{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:8px 0 0;list-style:none}
-.formula-sample li{max-width:100%;padding:4px 10px;border-radius:8px;background:#fffaf0;border:1px solid #e2c995;font-size:16px;line-height:1.35;font-weight:600;color:#402814}
-.protected-document .formula-sample li{font-size:18px}
+/* Isese Ponbele | Oogun collection & reader */
+:root{--og-cream:#f9f3e7;--og-paper:#fffaf0;--og-ink:#241910;--og-muted:#6b5541;--og-gold:#b58642;--og-border:#dfcba9;--og-deep:#25170f}
+.oogun-library-hero,.oogun-detail-hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(100deg,rgba(25,15,9,.99) 0%,rgba(36,22,12,.96) 47%,rgba(36,22,12,.64) 100%),url('/assets/opon-ifa.webp') 78% 48%/cover;color:#fff6e5;border:1px solid #8a663b;border-radius:22px}
+.oogun-library-hero{padding:clamp(28px,5vw,72px);margin:18px auto 0}
+.oogun-library-hero .breadcrumbs,.oogun-library-hero .breadcrumbs a,.oogun-library-hero .breadcrumbs span{color:#e8d0ab}
+.oogun-hero-inner{position:relative;max-width:760px}
+.oogun-detail-brand{display:flex;align-items:center;gap:12px;margin-bottom:20px;color:#edc88f;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.oogun-detail-brand img,.oogun-open-brand img{border-radius:50%;object-fit:contain;background:#1e120a;border:1px solid #b58b4f}
+.oogun-library-hero h1,.oogun-detail-hero h1{margin:0;color:#fff8e9!important;font-size:clamp(2.2rem,5vw,4.75rem);line-height:1.07!important;letter-spacing:-.025em;overflow-wrap:anywhere}
+.oogun-library-hero p,.oogun-detail-hero .oogun-detail-purpose{color:#ead9bb!important;font-size:clamp(1rem,1.8vw,1.2rem);line-height:1.55;margin:12px 0 0;max-width:630px}
+.oogun-hero-link{display:inline-flex;gap:8px;align-items:center;margin-top:22px;color:#f6d39c!important;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.oogun-archive-section{padding-top:30px!important}
+.oogun-archive-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:0 0 16px}
+.oogun-archive-heading h2{margin:0;font-size:clamp(1.45rem,3vw,2.1rem);color:var(--og-ink)}
+.oogun-result-count{font-size:.9rem;color:var(--og-muted);font-weight:650}
+.oogun-toolbar.heritage-toolbar{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 25px;padding:18px;background:#fff9ed;border:1px solid var(--og-border);border-radius:15px}
+.heritage-toolbar .search-input{width:100%;min-width:0;min-height:52px;border:1px solid #cdb38a;border-radius:10px;padding:13px 18px;background:#fff;color:var(--og-ink);font-size:1rem}
+.heritage-toolbar .filter-chips{display:flex;gap:7px;flex-wrap:wrap}
+.heritage-toolbar .chip{padding:8px 13px;border:1px solid #ddc8a7;border-radius:30px;background:#fbf1de;color:#66472b;font-size:.82rem;font-weight:700}
+.heritage-toolbar .chip.active{background:#3a2415;color:#fff5e3;border-color:#3a2415}
+.oogun-preview-grid{gap:18px;align-items:stretch}
+.oogun-preview-card.heritage-formula-card{min-width:0;padding:0!important;display:flex;flex-direction:column;overflow:hidden;background:var(--og-paper);border:1px solid var(--og-border);border-radius:17px;box-shadow:0 12px 24px rgba(54,31,14,.075);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.heritage-formula-card:hover{transform:translateY(-4px);border-color:#b58a4f;box-shadow:0 16px 34px rgba(54,31,14,.15)}
+.heritage-formula-card .oogun-card-identity{display:flex;align-items:center;min-height:78px;gap:10px;padding:13px 17px;position:relative;background:linear-gradient(102deg,#2e1c11,#54402a);color:#f3d5a5;text-decoration:none;border-bottom:2px solid #bf945a}
+.heritage-formula-card .oogun-card-identity::after,.oogun-detail-hero::after{content:"";pointer-events:none;position:absolute;inset:auto 0 0;height:5px;background:repeating-linear-gradient(135deg,transparent 0 7px,#bd90544d 7px 9px,transparent 9px 14px)}
+.heritage-formula-card .oogun-seal{flex:0 0 46px;width:46px;height:46px;border-radius:50%;overflow:hidden;border:1px solid #b88d50;background:#1b100a}
+.heritage-formula-card .oogun-seal img{width:100%;height:100%;object-fit:contain}
+.heritage-formula-card .oogun-category-pill{padding:0!important;min-width:0;line-height:1.35;color:#f3d5a5!important;background:transparent!important;border:0!important;font-size:.79rem;font-weight:750;letter-spacing:.01em;text-transform:none;overflow-wrap:anywhere}
+.heritage-formula-card .oogun-card-arrow{margin-left:auto;font-size:1.35rem;color:#e7c68e}
+.heritage-formula-card .oogun-card-content{display:flex;flex-direction:column;flex:1;padding:19px 18px 13px}
+.heritage-formula-card h3{font-size:clamp(1.15rem,2vw,1.48rem)!important;line-height:1.2!important;color:var(--og-ink);margin:0 0 8px;overflow-wrap:anywhere}
+.heritage-formula-card .oogun-title-link{color:var(--og-ink)!important;text-decoration:none}
+.heritage-formula-card .oogun-title-link:hover{text-decoration:underline;text-underline-offset:3px}
+.heritage-formula-card .oogun-card-purpose{font-size:.89rem;min-height:0!important;line-height:1.45;margin:0 0 14px;color:var(--og-muted);font-weight:500;overflow-wrap:anywhere;text-transform:none}
+.heritage-formula-card .formula-sample{margin:auto 0 0}
+.formula-sample{padding:13px 14px;margin:0 0 16px;border:1px solid #e6d6bb;border-left:0;border-radius:11px;background:#f4ead7;overflow-wrap:anywhere}
+.formula-sample .oogun-material-header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;padding-bottom:9px;border-bottom:1px solid #ddc8a4}
+.formula-sample .oogun-material-header strong{font-size:.9rem;color:#694821;text-transform:none;letter-spacing:0}
+.formula-sample .oogun-material-header span{font-size:.75rem;color:#856c4d;font-weight:650}
+.formula-sample ul{display:grid;gap:6px;padding:0;margin:9px 0 0;list-style:none}
+.formula-sample li{display:flex;gap:9px;align-items:flex-start;max-width:100%;padding:0;border:0;background:transparent;border-radius:0;font-size:.94rem;line-height:1.43;color:#342416;font-weight:650;overflow-wrap:anywhere}
+.formula-sample li::before{content:"";flex:0 0 7px;width:7px;height:7px;margin-top:.48em;background:#ac7e40;transform:rotate(45deg)}
+.formula-sample .oogun-no-sample{margin:9px 0 0;min-height:0;font-size:.89rem;line-height:1.4;color:var(--og-muted);font-weight:500}
+.heritage-formula-card .oogun-preview-action{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:47px;margin:4px 18px 18px;padding:10px 14px;border:1px solid #b68c51;border-radius:10px;background:#fff9eb;color:#704b22!important;text-decoration:none;font-weight:800;font-size:.9rem;transition:background .2s,color .2s}
+.heritage-formula-card .oogun-preview-action:hover{background:#382315;color:#fff7e4!important}
+.heritage-formula-card a:focus-visible,.heritage-toolbar button:focus-visible,.oogun-access-panel a:focus-visible,.oogun-access-panel button:focus-visible{outline:3px solid #d19a4b;outline-offset:3px}
+.oogun-reader-shell{padding:22px 0 45px}
+.oogun-reader-breadcrumb{display:flex;align-items:center;gap:9px;font-size:.85rem;color:#6c5741;flex-wrap:wrap;margin:0 0 17px}
+.oogun-reader-breadcrumb a{color:#77532c;font-weight:750}
+.heritage-formula-detail{max-width:1120px;margin:0 auto 30px}
+.oogun-detail-hero{padding:clamp(25px,5vw,66px);border-bottom:4px solid #b68d54;min-height:245px;display:flex;align-items:center}
+.oogun-detail-hero h1{font-size:clamp(2rem,4.8vw,4rem)}
+.oogun-detail-language{color:#d9b77d!important;font-size:.83rem;margin:16px 0 0;font-weight:700}
+.oogun-detail-layout{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(280px,.78fr);align-items:start;gap:20px;margin-top:20px}
+.oogun-paper{min-width:0;padding:clamp(22px,4vw,42px);background:var(--og-paper);border:1px solid var(--og-border);border-radius:17px;box-shadow:0 10px 25px #38200e0b;color:var(--og-ink)}
+.oogun-paper .oogun-panel-title{font-size:clamp(1.55rem,3vw,2.05rem);color:#382619;line-height:1.15;margin:0}
+.oogun-panel-subtitle{margin:4px 0 19px;color:#84654a;font-size:.9rem}
+.oogun-paper .formula-sample{padding:5px 0 5px;background:transparent;border:0;margin:0}
+.oogun-paper .formula-sample ul{margin:0;gap:11px}
+.oogun-paper .formula-sample li{font-size:clamp(1rem,2vw,1.15rem);background:#f4ead7;padding:12px 15px;border:1px solid #e5d6b8;border-radius:9px}
+.oogun-preview-rule{height:1px;background:#e0ccb0;margin:24px 0 18px}
+.oogun-access-caption{color:var(--og-muted);margin:0;font-size:.9rem;line-height:1.5}
+.oogun-access-panel.unlock-panel{display:flex;flex-direction:column;margin:0;padding:clamp(22px,3vw,31px);gap:13px;background:linear-gradient(145deg,#3c291b,#23150d);border:1px solid #a77a42;border-radius:17px;color:#fff3df;box-shadow:0 11px 30px #24170e25}
+.oogun-lock-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid #b89153;background:#8e69352b;color:#e8c48d;border-radius:50%}
+.oogun-lock-mark svg{width:23px;height:23px}
+.oogun-access-panel h2{font-size:1.6rem;color:#fff3df!important;line-height:1.2;margin:2px 0}
+.oogun-access-panel p{color:#e4cda9!important;font-size:.91rem;line-height:1.5;margin:0}
+.oogun-access-panel .whatsapp-code-btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;width:100%;padding:11px 12px;background:#166c47!important;border:1px solid #65a47e;color:#fff!important;border-radius:10px;text-align:center;text-decoration:none;font-size:.95rem;font-weight:800}
+.oogun-access-panel .whatsapp-code-btn:hover{background:#105237!important}
+.oogun-access-panel .whatsapp-code-btn svg{width:23px;height:23px;flex-shrink:0}
+.oogun-access-panel #oogun-unlock-form{display:flex;flex-direction:column;gap:8px;margin:3px 0 0;width:100%}
+.oogun-access-panel #oogun-unlock-form label{font-size:.86rem;font-weight:700;color:#e9d6b6}
+.oogun-code-row{display:flex;flex-wrap:wrap;gap:8px}
+.oogun-access-panel input#oogun-password{width:100%;min-width:0;flex:1 1 155px;padding:12px;min-height:45px;color:#2e1b11;background:#fff7e7;border:1px solid #d3ae73;border-radius:9px;font-size:.91rem}
+.oogun-access-panel button.btn,.oogun-access-panel .oogun-enter-code{display:flex;align-items:center;justify-content:center;min-height:45px;padding:10px 16px;color:#2b190c!important;background:#e8c487!important;border:1px solid #ddb477;border-radius:9px;font-size:.89rem;font-weight:800;text-decoration:none}
+.oogun-access-panel .unlock-error:empty{display:none}
+.oogun-access-panel .unlock-error{color:#ffb8a6!important;font-size:.84rem;line-height:1.45}
+.heritage-formula-document .oogun-open-brand{display:flex;gap:10px;align-items:center;padding:17px 22px;color:#f3d8af;background:#342115;border-radius:13px 13px 0 0;border:1px solid #a77d49;font-size:.9rem;font-weight:750}
+.heritage-formula-document .oogun-formatted-document{border-color:#dfcba9;background:#fffcf4;border-radius:0 0 13px 13px;box-shadow:0 10px 27px rgba(47,31,18,.07)}
+.heritage-formula-document .oogun-language-tabs{padding:12px;background:#f1e7d3;border:1px solid #dfcba9}
+.heritage-formula-document .oogun-language-tabs button{border-radius:8px}
+.heritage-release-main{max-width:1200px;margin:0 auto;padding:22px clamp(16px,4vw,42px) 60px}
+.heritage-release-main .oogun-archive-heading{margin-top:35px}
+.heritage-release-main .oogun-preview-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.heritage-release-header{background:#27180f;border-bottom:1px solid #9d7544}
+.heritage-release-header .container{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
+.heritage-release-header .brand{color:#fff3db;text-decoration:none;display:flex;align-items:center;gap:9px;font-weight:800}
+.heritage-release-header .brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}
+.heritage-release-header nav{display:flex;gap:17px;flex-wrap:wrap;align-items:center}
+.heritage-release-header nav a{color:#f0dab7;font-size:.9rem;font-weight:650;text-decoration:none}
+.heritage-release-main .oogun-library-hero{margin:0}
+.heritage-release-footer{border-top:1px solid #dcc6a5;color:#604831;text-align:center;padding:24px 16px;font-weight:600;font-size:.9rem}
+.oogun-empty{grid-column:1/-1;text-align:center;padding:30px;color:var(--og-muted)}
+@media(max-width:900px){.oogun-detail-layout{grid-template-columns:1fr}.heritage-release-main .oogun-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.oogun-preview-grid,.heritage-release-main .oogun-preview-grid{grid-template-columns:1fr;gap:14px}.oogun-library-hero,.oogun-detail-hero{border-radius:15px;background-position:70% center}.oogun-detail-hero{min-height:212px}.heritage-toolbar .filter-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.heritage-toolbar .chip{flex-shrink:0}.heritage-release-header nav{gap:9px}.heritage-release-header nav a{font-size:.8rem}.heritage-release-header .brand span{font-size:.8rem}.heritage-formula-card .oogun-card-content{padding:17px}.oogun-detail-layout{gap:14px}}
+@media(prefers-reduced-motion:reduce){.heritage-formula-card,.heritage-formula-card .oogun-preview-action{transition:none!important}.heritage-formula-card:hover{transform:none}}
+
+.home-oogun-grid.show-all .heritage-formula-card{display:flex}

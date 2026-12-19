@@ -12,7 +12,7 @@
   const plain=v=>String(v??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
   const categoryOrder=["Adayeba","Health & Ìwòsàn","Protection","Wealth & Favour","Awíṣe & Command","Love & Attraction","Victory & Defence","Travel & Weather","General Oogun"];
   const categoryOf=x=>{
-    const t=plain([x.title,x.titleEnglish,x.subtitle,x.preview,x.contentPreview,x.sourceName].join(" "));
+    const t=plain([x.title,x.titleEnglish,x.subtitle].join(" "));
     if(x.source==="iwosan2") return "Health & Ìwòsàn";
     if(/(awise|afohunse|apase|asoribe|olugbohun|mayehun|ase inu|command|utterance|voice|word|statement)/.test(t)) return "Awíṣe & Command";
     if(/(aabo|idaabobo|protect|protection|isori|ikujenjo|magun|attack|harmful|death|iku|sudden attack)/.test(t)) return "Protection";
@@ -46,9 +46,11 @@
   C=[...fresh,...mixEntries(C.filter(x=>x.source!=="scheduled").map(x=>({...x,category:x.category||categoryOf(x)})))];
   const linkFor=x=>x.source==="scheduled"?"/oogun/"+encodeURIComponent(x.slug):"oogun-document.html?id="+encodeURIComponent(x.id);
   const HOME_ORDER=[...C];
-  const ARCHIVE_DATE="08 OCT 2026";
+  const categoryLabels={"Adayeba":"Adayeba","Health & Ìwòsàn":"Ìwòsàn · Traditional medicine","Protection":"Ààbò · Protection","Wealth & Favour":"Awúre · Prosperity & favour","Awíṣe & Command":"Awíṣe · Sacred speech","Love & Attraction":"Ìfẹ́ · Affection","Victory & Defence":"Ìṣẹ́gun · Victory & defence","Travel & Weather":"Ìrìnàjò · Travel & weather","General Oogun":"Òògùn · General tradition"};
+  const displayCategory=x=>categoryLabels[x.category||categoryOf(x)]||x.category||categoryOf(x);
+  const titleOf=x=>x.id==="baba-21"?"EYONU":x.id==="baba-26"?"MAYEHUN":x.title;
   const whatsappUrl=x=>"https://wa.me/2347047604452?text="+encodeURIComponent(
-    `Hello Isese Ponbele, I would like to buy an access code for ${x.title} (${x.id}). Please send me the price and payment details.`
+    `Hello Isese Ponbele, I would like to buy an access code for ${titleOf(x)} (${x.id}). Please send me the price and payment details.`
   );
   const whatsappIcon='<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.1 4.2a11.5 11.5 0 0 0-9.9 17.4L4.5 27.8l6.4-1.7a11.5 11.5 0 1 0 5.2-21.9Zm0 20.9c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.8 1 1-3.7-.2-.4a9.4 9.4 0 1 1 8.7 4.8Zm5.2-7c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-4-3.4-.3-.5.3-.5.8-1.7.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.2-.3-.3-.6-.4Z"/></svg>';
   // Public excerpts only. Keep access-controlled content out of the catalogue.
@@ -398,26 +400,20 @@
     "baba-186": ["Owo Eyo", "Atare"],
     "baba-190": ["Igba to ti fo", "Esinsin"]
   };
-  const description=x=>(x.subtitle||x.titleEnglish||x.preview||"").replace(/^\(|\)$/g,"").trim();
-  const purpose=x=>plain(description(x))===plain(x.title)?"":description(x);
-  function excerpt(x){
-    const items=x.sample||samples[x.id];
-    if(!items) return '<div class="formula-sample"><strong>About this entry</strong><p>'+
-      (x.restricted?'Description only. No preparation or usage is included.':'No separate materials list is available.')+'</p></div>';
-    return `<div class="formula-sample"><strong>Selected materials</strong>
-      <ul>${items.map(name=>`<li>${esc(name)}</li>`).join("")}</ul>
-    </div>`;
+  const description=x=>{if(x.id==="baba-21")return "Traditional favour / acceptance preparation";if(x.id==="baba-26")return "Traditional “refuse me not” preparation";return String(x.subtitle||x.titleEnglish||"").replace(/^\(|\)$/g,"").trim();};
+  const purpose=x=>plain(description(x))===plain(titleOf(x))?"":description(x);
+  const materialsOf=x=>Array.isArray(x.sample)?x.sample:samples[x.id]||[];
+  function excerpt(x,detail=false){
+    const items=materialsOf(x);
+    return `<div class="formula-sample">${detail?"":'<div class="oogun-material-header"><strong>Àwọn èròjà</strong><span>Materials preview</span></div>'}${items.length?`<ul>${items.map(name=>`<li>${esc(name)}</li>`).join("")}</ul>`:`<p class="oogun-no-sample">${x.restricted?"Description only":"No materials preview available"}</p>`}</div>`;
   }
-  function matches(x,query){
-    return !query || plain([x.title,x.titleEnglish,x.subtitle,x.preview,x.category,x.sourceName,...(x.sample||samples[x.id]||[])].join(" ")).includes(query);
-  }
-  const card=x=>`<article class="oogun-preview-card">
-    <div class="oogun-card-top"><span class="oogun-date">${esc(x.archiveDate||ARCHIVE_DATE)}</span><span class="locked-pill">🔒 Paid access code required</span></div>
-    <span class="oogun-category-pill">${esc(x.category||categoryOf(x))}</span>
-    <h3><a class="oogun-title-link" href="${linkFor(x)}">${esc(x.title)}</a></h3>
+  function matches(x,query){return !query||plain([titleOf(x),x.titleEnglish,description(x),x.category,displayCategory(x),...materialsOf(x)].join(" ")).includes(query);}
+  const card=x=>`<article class="oogun-preview-card heritage-formula-card">
+    <a class="oogun-card-identity" href="${linkFor(x)}"><span class="oogun-seal" aria-hidden="true"><img src="/assets/isese-ponbele-logo-polished.webp" alt="" loading="lazy" width="46" height="46"></span><span class="oogun-category-pill">${esc(displayCategory(x))}</span><span class="oogun-card-arrow" aria-hidden="true">↗</span></a>
+    <div class="oogun-card-content"><h3><a class="oogun-title-link" href="${linkFor(x)}">${esc(titleOf(x))}</a></h3>
     ${purpose(x)?`<p class="oogun-card-purpose">${esc(purpose(x))}</p>`:""}
-    ${excerpt(x)}
-    <a class="text-link" href="${linkFor(x)}">${x.source==="scheduled"?"View preview":"Buy or enter access code"} →</a>
+    ${excerpt(x)}</div>
+    <a class="oogun-preview-action" href="${linkFor(x)}"><span>View preview</span><span aria-hidden="true">→</span></a>
   </article>`;
 
   const home=document.querySelector("#oogun-home-preview");
@@ -449,14 +445,15 @@
     const categories=categoryOrder.filter(x=>present.has(x));
     if(filterWrap){
       filterWrap.innerHTML=`<button class="chip active" type="button" data-oogun-category="all">All</button>`+
-        categories.map(x=>`<button class="chip" type="button" data-oogun-category="${esc(x)}">${esc(x)}</button>`).join("");
+        categories.map(x=>`<button class="chip" type="button" data-oogun-category="${esc(x)}">${esc(categoryLabels[x]||x)}</button>`).join("");
     }
     const filters=[...document.querySelectorAll("[data-oogun-category]")];
     let category="all";
     const draw=()=>{
       const q=plain(search?.value).trim();
       const rows=C.filter(x=>(category==="all"||x.category===category)&&matches(x,q));
-      list.innerHTML=rows.map(card).join("")||'<p role="status">No matching formulas.</p>';
+      const count=document.getElementById("oogun-result-count");if(count)count.textContent=`${rows.length} ${rows.length===1?"entry":"entries"}`;
+      list.innerHTML=rows.map(card).join("")||'<p class="oogun-empty" role="status">No matching formulas.</p>';
     };
     search?.addEventListener("input",draw);
     filters.forEach(b=>b.addEventListener("click",()=>{category=b.dataset.oogunCategory;filters.forEach(x=>x.classList.toggle("active",x===b));draw();}));
@@ -468,22 +465,18 @@
     const id=new URLSearchParams(location.search).get("id");
     const x=C.find(v=>v.id===id);
     if(!x){docRoot.innerHTML='<div class="empty-state">Document not found.</div>';return;}
-    document.title=x.title+" — Isese Ponbele";
+    document.title=titleOf(x)+" — Isese Ponbele";
     const renderLocked=(msg="")=>{
-      docRoot.innerHTML=`<article class="protected-document">
-        <div class="document-kicker"><span>${esc(x.sourceName)}</span><span>${esc(x.archiveDate||ARCHIVE_DATE)}</span>${x.page?`<span>Page ${esc(x.page)}</span>`:""}</div>
-        <h1>${esc(x.title)}</h1>
-        ${purpose(x)?`<p class="doc-subtitle">${esc(purpose(x))}</p>`:""}
-        ${excerpt(x)}
-        ${x.bilingual?`<span class="bilingual-preview-pill">English + Yorùbá</span>`:""}
-        <div class="unlock-panel">
-          <div><span class="lock-icon">🔒</span><h2>Paid access code required</h2><p>Contact us on WhatsApp for the price and payment details. If you already have a code, enter it below.</p></div>
-          <a class="whatsapp-code-btn" href="${whatsappUrl(x)}" target="_blank" rel="noopener">${whatsappIcon}<span>Buy an access code on WhatsApp</span></a>
-          <form id="oogun-unlock-form"><input id="oogun-password" type="password" autocomplete="current-password" aria-label="Access code" placeholder="Enter your access code" required><button class="btn btn-gold" type="submit">Unlock document</button></form>
-          <p class="unlock-error" id="oogun-unlock-error">${esc(msg)}</p>
-        </div>
+      docRoot.innerHTML=`<article class="oogun-detail heritage-formula-detail">
+        <header class="oogun-detail-hero"><div class="oogun-hero-inner"><div class="oogun-detail-brand"><img src="/assets/isese-ponbele-logo-polished.webp" width="56" height="56" alt="Isese Ponbele"><span>${esc(displayCategory(x))}</span></div><h1>${esc(titleOf(x))}</h1>${purpose(x)?`<p class="oogun-detail-purpose">${esc(purpose(x))}</p>`:""}${x.bilingual?`<p class="oogun-detail-language">English · Yorùbá</p>`:""}</div></header>
+        <div class="oogun-detail-layout"><section class="oogun-paper"><h2 class="oogun-panel-title">Àwọn èròjà</h2><p class="oogun-panel-subtitle">Selected materials</p>${excerpt(x,true)}<div class="oogun-preview-rule"></div><p class="oogun-access-caption">${x.restricted?"This entry contains traditional documentation.":"Preparation and usage are reserved for paid access."}</p></section>
+        <aside class="unlock-panel oogun-access-panel" aria-label="Formula access"><div class="oogun-lock-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v2"/></svg></div><h2>${x.restricted?"Access the documentation":"Read the complete formula"}</h2><p>Buy an access code on WhatsApp or enter a code you already have.</p>
+          <a class="whatsapp-code-btn" href="${whatsappUrl(x)}" target="_blank" rel="noopener">${whatsappIcon}<span>Buy access code</span></a>
+          <form id="oogun-unlock-form"><label for="oogun-password">Your access code</label><div class="oogun-code-row"><input id="oogun-password" type="password" autocomplete="current-password" placeholder="Enter access code" required><button class="btn btn-gold" type="submit">Unlock</button></div></form>
+          <p class="unlock-error" role="status" id="oogun-unlock-error">${esc(msg)}</p>
+        </aside></div>
       </article>`;
-      const saved=sessionStorage.getItem("oogun_access_password")||"";
+      let saved="";try{saved=sessionStorage.getItem("oogun_access_password")||""}catch(e){}
       const input=document.querySelector("#oogun-password"); if(input&&saved) input.value=saved;
       document.querySelector("#oogun-unlock-form")?.addEventListener("submit",async e=>{
         e.preventDefault();
@@ -493,7 +486,7 @@
           const r=await fetch("/api/oogun",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:x.id,password})});
           const data=await r.json();
           if(!r.ok) throw new Error(data.error||"Access denied");
-          sessionStorage.setItem("oogun_access_password",password);
+          try{sessionStorage.setItem("oogun_access_password",password)}catch(e){}
           renderOpen(data.document);
         }catch(err){renderLocked(err.message||"Access denied");}
       });
@@ -552,7 +545,7 @@
       const block=(lang)=>{
         const english=lang==="en";
         const raw=sectionize(english?d.contentEnglish:d.contentYoruba);
-        const title=d.titleOriginal||d.title;
+        const title=titleOf({...d,title:d.titleOriginal||d.title});
         const subtitle=english
           ? (d.subtitle||((d.titleEnglish&&d.titleEnglish!==title)?`(${d.titleEnglish})`:""))
           : (d.subtitle||"");
@@ -589,15 +582,15 @@
       }else{
         const raw=sectionize(d.content||"");
         body=formulaBlock({
-          title:d.title,
-          subtitle:d.subtitle||"",
+          title:titleOf(d),
+          subtitle:purpose(d),
           materials:raw.materials,
           preparation:raw.preparation||(!raw.materials.length&&!raw.usage?d.content:""),
           usage:raw.usage,
           lang:"en"
         });
       }
-      docRoot.innerHTML=`<article class="protected-document open secure-oogun-document">${body}</article>`;
+      docRoot.innerHTML=`<article class="protected-document open secure-oogun-document heritage-formula-document"><div class="oogun-open-brand"><img src="/assets/isese-ponbele-logo-polished.webp" alt="Isese Ponbele" width="45" height="45"><span>${esc(displayCategory(x))}</span></div>${body}</article>`;
       if(bilingual){
         const buttons=[...docRoot.querySelectorAll("[data-oogun-lang]")];
         const panels=[...docRoot.querySelectorAll("[data-oogun-panel]")];
