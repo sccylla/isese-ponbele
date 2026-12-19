@@ -23,6 +23,14 @@
     {
       "source": "/word/:slug",
       "destination": "/api/word?slug=:slug"
+    },
+    {
+      "source": "/es-mx/",
+      "destination": "/es-mx/index.html"
+    },
+    {
+      "source": "/es-mx/:topic([a-z0-9-]+)",
+      "destination": "/es-mx/:topic.html"
     }
   ],
   "headers": [
@@ -49,6 +57,11 @@
     {
       "source": "/index.html",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/heritage/es.html",
+      "destination": "/es-mx/enciclopedia",
       "permanent": true
     }
   ]
