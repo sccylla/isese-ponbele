@@ -201,3 +201,56 @@ body.botanical {
 
 /* Final visual QA: keep short plant names whole and give long names room to wrap naturally. */
 .botanical .bot-profile .bot-profile-hero>div{width:min(100%,730px);max-width:100%}.botanical .bot-profile .bot-profile-hero h1{max-width:100%;width:auto;overflow-wrap:break-word;word-break:normal}.botanical .bot-profile .bot-profile-hero::before{background:linear-gradient(90deg,#153b26 0%,#153b26 32%,#153b26eb 39%,#153b2688 68%,#153b260c 100%),var(--bot-picture) right center/62% auto no-repeat}.botanical .bot-card:nth-child(3n + 2)::before{background-position:center,center 24%}.botanical .bot-card:nth-child(3n)::before{background-position:center,center 82%}@media(max-width:780px){.botanical .bot-profile .bot-profile-hero::before{background:linear-gradient(90deg,#153b26e8 0%,#153b26db 35%,#153b26ab 60%,#153b2660 100%),var(--bot-picture) right center/cover no-repeat}.botanical .bot-profile .bot-profile-hero>div{width:100%}}
+/* Specimen photography and typography */
+@font-face{font-family:"Botanical Nunito";src:url("/assets/botanical-nunito.woff2") format("woff2");font-style:normal;font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Botanical Bricolage";src:url("/assets/botanical-bricolage.woff2") format("woff2");font-style:normal;font-weight:200 800;font-display:swap}
+body.botanical{--bot-text-font:"Botanical Nunito","Baloo 2",system-ui,sans-serif;--bot-display-font:"Botanical Bricolage","Botanical Nunito",system-ui,sans-serif;font-family:var(--bot-text-font)!important;font-size:1.04rem}
+.botanical :is(p,a,span,small,li,dt,dd,summary,label,input,select,button,nav,footer,figcaption){font-family:var(--bot-text-font)!important}
+.botanical :is(h1,h2,h3,h4,.heritage-brand strong,.bot-stats strong){font-family:var(--bot-display-font)!important}
+.botanical .bot-hero h1{font-weight:700;letter-spacing:-.046em;line-height:1.04}
+.botanical :is(.bot-heading,.bot-guide h2,.bot-document h2,.bot-facts h2,.bot-notes h2,.bot-related h2){font-weight:700;letter-spacing:-.027em}
+.botanical .bot-card h2{font-weight:700;letter-spacing:-.035em}
+.botanical .bot-card h2 a{font-family:var(--bot-display-font)!important}
+.botanical .bot-stats strong{font-weight:650}
+.botanical .bot-button,.botanical .heritage-filter input,.botanical .heritage-filter select{font-family:var(--bot-text-font)!important}
+.botanical .bot-card::before{display:none!important;content:none!important;background:none!important}
+.botanical .bot-specimen-preview{position:relative;display:block;overflow:hidden;aspect-ratio:1.58;background:#e6eddd;flex:none;border-bottom:1px solid #dce4d2}
+.botanical .bot-specimen-preview img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+.botanical .bot-card:hover .bot-specimen-preview img{transform:scale(1.035)}
+.botanical .bot-specimen-preview.bot-preserved img{object-fit:contain;background:#f5f1e6}
+.botanical .bot-no-photo{display:grid;place-items:center;min-height:110px;background:radial-gradient(ellipse at center,#f3f6eb,#e3ebd9);color:#5b7351;text-align:center;padding:17px;font-size:.82rem;font-weight:600}
+.botanical .bot-card .heritage-theme{position:static;align-self:flex-start;max-width:calc(100% - 30px);margin:13px 15px 0;color:#325a39!important;background:#e7efde;border:0;padding:5px 8px;border-radius:4px;font-size:.67rem;font-weight:800;letter-spacing:.045em;line-height:1.18}
+.botanical .bot-card h2{margin:11px 17px 7px}
+.botanical .bot-card .bot-common{font-weight:750}
+.botanical .bot-card .bot-latin{font-size:.88rem}
+.botanical .bot-card .bot-card-summary{font-size:.90rem;line-height:1.55}
+.botanical .bot-profile .bot-profile-hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,62px);min-height:0;padding:clamp(26px,4.5vw,60px);margin-bottom:24px;background:linear-gradient(125deg,#102f20,#244b30);border:1px solid #284d33}
+.botanical .bot-profile .bot-profile-hero::before{display:none!important;content:none!important;background:none!important}
+.botanical .bot-profile .bot-profile-hero>div{width:auto;max-width:100%}
+.botanical .bot-profile .bot-profile-hero h1{max-width:100%;font-size:clamp(2.5rem,5.2vw,4.75rem);text-wrap:balance;overflow-wrap:break-word}
+.botanical .bot-photo-frame{min-width:0;margin:0;align-self:center;padding:9px;background:#f9faef;border-radius:13px;box-shadow:0 13px 30px #0b1b1455}
+.botanical .bot-photo-frame img{display:block;width:100%;max-height:390px;aspect-ratio:4/3;object-fit:contain;background:#e8eddf;border-radius:7px}
+.botanical .bot-photo-frame figcaption{padding:9px 5px 3px;font-size:.76rem;line-height:1.5;color:#567151;overflow-wrap:anywhere}
+.botanical .bot-photo-frame figcaption i{color:#30523a;font-weight:700}
+.botanical .bot-photo-frame figcaption a{color:#466640;text-decoration:underline;text-underline-offset:2px}
+.botanical .bot-photo-frame.bot-no-photo{background:#e7eddf;min-height:180px;aspect-ratio:4/3;color:#4f6646;box-shadow:none}
+.botanical .bot-photo-frame.bot-no-photo p{color:#4f6646;font-size:.95rem;text-align:center}
+.botanical .bot-photo-credits{font-size:.76rem;color:#61765d;margin:0;line-height:1.5}
+@media(max-width:780px){
+ .botanical .bot-profile .bot-profile-hero{grid-template-columns:1fr;gap:24px;padding:26px}
+ .botanical .bot-profile .bot-profile-hero h1{font-size:clamp(2.6rem,8vw,4.1rem)}
+ .botanical .bot-photo-frame{max-width:100%}
+ .botanical .bot-photo-frame img{max-height:350px}
+}
+@media(max-width:490px){
+ .botanical .bot-card .heritage-theme{margin:10px 10px 0;max-width:calc(100% - 20px);font-size:.59rem;padding:4px 5px}
+ .botanical .bot-card h2{margin:9px 11px 6px;font-size:1.27rem}
+ .botanical .bot-card .bot-latin{font-size:.76rem}
+ .botanical .bot-card .bot-card-summary{font-size:.79rem;line-height:1.45}
+ .botanical .bot-card .bot-specimen-preview{aspect-ratio:1.26}
+ .botanical .bot-profile .bot-profile-hero{padding:22px 17px}
+ .botanical .bot-photo-frame img{max-height:300px}
+ .botanical .bot-photo-frame figcaption{font-size:.72rem}
+ .botanical .bot-hero h1 {font-size:2.45rem}
+}
+@media(prefers-reduced-motion:reduce){.botanical .bot-specimen-preview img{transition:none;transform:none!important}}

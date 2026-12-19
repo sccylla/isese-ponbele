@@ -1,0 +1,992 @@
+{
+  "inabiri": {
+    "species": "Plumbago zeylanica",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-120406-4368-Plumbago_zeylanica-flowers_and_leaves-Kawela_Bridge-Molokai_(24508173564).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/inabiri.webp"
+  },
+  "ebolo": {
+    "species": "Crassocephalum crepidioides",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-160122-3524-Crassocephalum_crepidioides-Secusio_extensa_larva_feeding_on_leaves-Hawea_Pl_Olinda-Maui_(26947147915).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ebolo.webp"
+  },
+  "akintola-taku": {
+    "species": "Chromolaena odorata",
+    "artist": "No machine-readable author provided. M.arunprasad assumed (based on copyright claims).",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Chromolaena_odorata_leaves_(2006).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/akintola-taku.webp"
+  },
+  "lapalapa-pupa": {
+    "species": "Jatropha gossypiifolia",
+    "artist": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jatropha_gossypiifolia_kz13.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/lapalapa-pupa.webp"
+  },
+  "ejinrin": {
+    "species": "Momordica charantia",
+    "artist": "Forest & Kim Starr",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr_031108-0046_Momordica_charantia.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ejinrin.webp"
+  },
+  "girepu": {
+    "species": "Citrus × paradisi",
+    "artist": "Amada44",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citrus_x_paradisi_(Macfad.)_Pompelino_Grapefruit_002.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/girepu.webp"
+  },
+  "tomati": {
+    "species": "Solanum lycopersicum",
+    "artist": "Emőke Dénes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solanales_-_Solanum_lycopersicum_-_49.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/tomati.webp"
+  },
+  "ewa": {
+    "species": "Vigna unguiculata",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-080607-7270-Vigna_unguiculata_subsp_sesquipedalis-leaves-Greenhouse_behind_galley_Sand_Island-Midway_Atoll_(24914727855).jpg",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewa.webp"
+  },
+  "ogbe-akuko": {
+    "species": "Heliotropium indicum",
+    "artist": "Jeevan Jose, Kerala, India",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heliotropium_indicum_at_Kadavoor.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ogbe-akuko.webp"
+  },
+  "efinrin-wewe": {
+    "species": "Ocimum americanum",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-080607-7256-Ocimum_americanum-leaves_and_flowers-Greenhouse_behind_galley_Sand_Island-Midway_Atoll_(24797876812).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/efinrin-wewe.webp"
+  },
+  "jogbo": {
+    "species": "Mesosphaerum suaveolens",
+    "artist": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mesosphaerum_suaveolens_leaves.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/jogbo.webp"
+  },
+  "osibata": {
+    "species": "Nymphaea lotus",
+    "artist": "Jules Verne Times Two",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egyptian_white_water-lily_(Nymphaea_lotus)_with_Santa_Cruz_water-lily_(Victoria_cruziana)_leaves_in_the_background,_Botanical_Garden,_Uppsala,_Sweden_julesvernex2.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/osibata.webp"
+  },
+  "ogede": {
+    "species": "Musa paradisiaca",
+    "artist": "Mokkie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Variegated_Banana_(Musa_x_paradisiaca_%27Ae_Ae%27)_3.jpg",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ogede.webp"
+  },
+  "ireke": {
+    "species": "Saccharum officinarum",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-110307-2674-Saccharum_officinarum-habit-Kula_Botanical_Garden-Maui_(24782912550).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ireke.webp"
+  },
+  "ewe-kuropo": {
+    "species": "Physalis angulata",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-141025-2446-Physalis_angulata-fruit_and_leaves-Kawela_Bridge-Molokai_(24880057139).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewe-kuropo.webp"
+  },
+  "ege": {
+    "species": "Manihot esculenta",
+    "artist": "Eric Chan W.C.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manihot_esculenta_(Leaves).JPG",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ege.webp"
+  },
+  "arunpale": {
+    "species": "Dysphania ambrosioides",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-050816-3669-Dysphania_ambrosioides-leaves-Waiale_Gulch-Maui_(24684119542).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/arunpale.webp"
+  },
+  "ewedu": {
+    "species": "Corchorus olitorius",
+    "artist": "Judgefloro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:1612Saluyot_Philippines_Leaves_Flowers_08.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewedu.webp"
+  },
+  "asunran-pupa": {
+    "species": "Senna alata",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-031108-3206-Senna_alata-flower_leaves-Tree_Top_Park-Florida_(24649002086).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/asunran-pupa.webp"
+  },
+  "ewe-eran": {
+    "species": "Thaumatococcus daniellii",
+    "artist": "James Steakley",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thaumatococcus_daniellii.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewe-eran.webp"
+  },
+  "imi-esu": {
+    "species": "Ageratum conyzoides",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-180312-0868-Ageratum_conyzoides-leaves_and_stem-Kahikinui-Maui_(26367392847).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/imi-esu.webp"
+  },
+  "koko-pupa": {
+    "species": "Colocasia esculenta",
+    "artist": "Taro_leaf_underside,_backlit_by_sun.jpg : Avenue Derivative work: Avenue ( talk )",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taro_leaf_underside,_backlit_by_sun_-_edit.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/koko-pupa.webp"
+  },
+  "ahon-erin": {
+    "species": "Aloe vera",
+    "artist": "Steffen Bauer SaatPilot",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aloe_vera,_stemless_rosette_of_thick,_toothed,_succulent_leaves_(SaatPilot).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ahon-erin.webp"
+  },
+  "agbalumo": {
+    "species": "Chrysophyllum albidum",
+    "artist": "Oliversamson1",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysophyllum_albidum_African_Star_Apple.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/agbalumo.webp"
+  },
+  "aran": {
+    "species": "Spigelia anthelmia",
+    "artist": "João Medeiros",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spigelia_anthelmia.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/aran.webp"
+  },
+  "osan": {
+    "species": "Citrus sinensis",
+    "artist": "Syrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citrus_sinensis_Lucca_04.jpg",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/osan.webp"
+  },
+  "emi-ile": {
+    "species": "Euphorbia hirta",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-150325-0514-Euphorbia_hirta-leaves_seedheads-Residences_Sand_Island-Midway_Atoll_(24635264094).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/emi-ile.webp"
+  },
+  "pandoro": {
+    "species": "Kigelia africana",
+    "artist": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sausage_Tree_(Kigelia_africana)_leaves_(16463301755).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/pandoro.webp"
+  },
+  "ayu": {
+    "species": "Allium sativum",
+    "artist": "Steffen Bauer SaatPilot",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Allium_sativum_(garlic),_clump_of_upright_strap-shaped_garlic_leaves_in_a_garden_bed_(SaatPilot).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ayu.webp"
+  },
+  "asesa": {
+    "species": "Ficus asperifolia",
+    "artist": "Carel Jongkind",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ficus_asperifolia.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/asesa.webp"
+  },
+  "abamoda": {
+    "species": "Kalanchoe pinnata",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-080327-3835-Kalanchoe_pinnata-leaves-Makawao-Maui_(24279665063).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/abamoda.webp"
+  },
+  "ewe-ero": {
+    "species": "Coccinia grandis",
+    "artist": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr-011121-0014-Coccinia_grandis-flowers_and_leaves-Kahului-Maui_(24175858629).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewe-ero.webp"
+  },
+  "eru": {
+    "species": "Xylopia aethiopica",
+    "artist": "Gnagbo Anthelme",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xylopia_aethiopica_leaf.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/eru.webp"
+  },
+  "oju-oro": {
+    "species": "Pistia stratiotes",
+    "artist": "Benyamin Farnam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_leaves_i_Botanisk_hage_2.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/oju-oro.webp"
+  },
+  "eriri-ijebu": {
+    "species": "Vernonia colorata",
+    "artist": "Pierre Van Eeden",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vernonia_colorata02.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/eriri-ijebu.webp"
+  },
+  "afon": {
+    "species": "Treculia africana",
+    "artist": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Treculia_africana_-_Fruit_and_Spice_Park_-_Homestead,_Florida_-_DSC09007.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/afon.webp"
+  },
+  "agbado": {
+    "species": "Zea mays",
+    "artist": "Илья Руденко",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/506732118",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/agbado.webp"
+  },
+  "agbon": {
+    "species": "Cocos nucifera",
+    "artist": "Lord Koxinga",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_07_19030_5998_Chenggong_Township,_Highway_11,_Hotels,_Parks,_Taiwan,_Trees.JPG",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/agbon.webp"
+  },
+  "ahun": {
+    "species": "Alstonia boonei",
+    "artist": "Zac Peterson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/582387904",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ahun.webp"
+  },
+  "aidan": {
+    "species": "Tetrapleura tetraptera",
+    "artist": "NMNH",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tetrapleura_tetraptera-NMNH-13158020.jpg",
+    "representative": false,
+    "preserved": true,
+    "image": "/assets/botanical-plants/aidan.webp"
+  },
+  "ajeobale": {
+    "species": "Croton gratissimus",
+    "artist": "Robert Taylor",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/116392269",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ajeobale.webp"
+  },
+  "akerejupon": {
+    "species": "Palisota hirsuta",
+    "artist": "Philippe Hornus",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/655858566",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/akerejupon.webp"
+  },
+  "akoko": {
+    "species": "Newbouldia laevis",
+    "artist": "Denis Barthel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Newbouldia_laevis_Bioko_2013.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/akoko.webp"
+  },
+  "alubosa": {
+    "species": "Allium cepa",
+    "artist": "Robert H. Wardell",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/photos/63648634",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/alubosa.webp"
+  },
+  "apako": {
+    "species": "Cleistopholis patens",
+    "artist": "Lisa Hester",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/413780917",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/apako.webp"
+  },
+  "aridan-toro": {
+    "species": "Cassia fistula",
+    "artist": "renjus box",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/762290784",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/aridan-toro.webp"
+  },
+  "asofeyeje": {
+    "species": "Rauvolfia vomitoria",
+    "artist": "Dégboé Etienne Houédoté",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/165756754",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/asofeyeje.webp"
+  },
+  "ata": {
+    "species": "Capsicum annuum glabriusculum",
+    "artist": "Joey Santore",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/589300280",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ata.webp"
+  },
+  "atale": {
+    "species": "Zingiber officinale",
+    "artist": "white_cheeked_barbet",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/561871781",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/atale.webp"
+  },
+  "awogba-arun": {
+    "species": "Petiveria alliacea",
+    "artist": "Tara Severns",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/281471123",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/awogba-arun.webp"
+  },
+  "bomubomu": {
+    "species": "Calotropis procera",
+    "artist": "Saban-Sequén, E.A.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/127785350",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/bomubomu.webp"
+  },
+  "dongoyaro": {
+    "species": "Azadirachta indica",
+    "artist": "zebedeugalinha",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/716363010",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/dongoyaro.webp"
+  },
+  "efinrin-nla": {
+    "species": "Ocimum gratissimum gratissimum",
+    "artist": "Dr. Alexey Yakovlev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/508659776",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/efinrin-nla.webp"
+  },
+  "egusi": {
+    "species": "Citrullus mucosospermus",
+    "artist": "Kate McAlpine",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/610996602",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/egusi.webp"
+  },
+  "eje-jesu": {
+    "species": "Caladium bicolor",
+    "artist": "Helio Lourencini",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/581276169",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/eje-jesu.webp"
+  },
+  "elegede": {
+    "species": "Cucurbita pepo",
+    "artist": "Dave Behm",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/photos/229133056",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/elegede.webp"
+  },
+  "epa": {
+    "species": "Arachis hypogaea",
+    "artist": "F. Bemmerlein-Lux",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/384034516",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/epa.webp"
+  },
+  "esuru": {
+    "species": "Dioscorea dumetorum",
+    "artist": "Agnes",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/212262805",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/esuru.webp"
+  },
+  "ewe-oju": {
+    "species": "Coccinia barteri",
+    "artist": "timharris",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/38614687",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewe-oju.webp"
+  },
+  "ewe-rere": {
+    "species": "Senna occidentalis",
+    "artist": "Juan Cruzado Cortés",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/photos/58889387",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewe-rere.webp"
+  },
+  "ewe-tea": {
+    "species": "Cymbopogon citratus",
+    "artist": "Agnes",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/202250259",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewe-tea.webp"
+  },
+  "ewuro": {
+    "species": "Gymnanthemum amygdalinum",
+    "artist": "Abdul Hanif Arromy",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/690017405",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ewuro.webp"
+  },
+  "gbure": {
+    "species": "Talinum fruticosum",
+    "artist": "Helio Lourencini",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/100755522",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/gbure.webp"
+  },
+  "ibepe": {
+    "species": "Carica papaya",
+    "artist": "Stevie Steele",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/448157332",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ibepe.webp"
+  },
+  "igbagbo": {
+    "species": "Albizia lebbeck",
+    "artist": "Dinesh Valke",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/photos/359680370",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/igbagbo.webp"
+  },
+  "igbo": {
+    "species": "Solanum macrocarpon",
+    "artist": "Luc Strydom",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/278971432",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/igbo.webp"
+  },
+  "ila": {
+    "species": "Abelmoschus esculentus",
+    "artist": "Maria Janeiro",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/242550540",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ila.webp"
+  },
+  "ipin": {
+    "species": "Ficus exasperata",
+    "artist": "Dinesh Valke",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/photos/200439769",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ipin.webp"
+  },
+  "ireke-omode": {
+    "species": "Costus afer",
+    "artist": "Philippe Hornus",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/655281666",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ireke-omode.webp"
+  },
+  "iresi": {
+    "species": "Oryza sativa",
+    "artist": "Gannu03",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/photos/226864671",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/iresi.webp"
+  },
+  "iroko": {
+    "species": "Milicia excelsa",
+    "artist": "Sunday Berlioz KAKPO",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/29283875",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/iroko.webp"
+  },
+  "iru": {
+    "species": "Parkia biglobosa",
+    "artist": "Sunday Berlioz KAKPO",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/162523431",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/iru.webp"
+  },
+  "isu-ogirisako": {
+    "species": "Anchomanes difformis",
+    "artist": "Andikan Efiok Eduok",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anchomanes_difformis_Plant.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/isu-ogirisako.webp"
+  },
+  "itakun-ado": {
+    "species": "Lagenaria siceraria",
+    "artist": "Monics Paredes",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/354587858",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/itakun-ado.webp"
+  },
+  "kankan-ayaba": {
+    "species": "Luffa aegyptiaca",
+    "artist": "Camille Boucher",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/photos/457593750",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/kankan-ayaba.webp"
+  },
+  "kole-ori-ogba": {
+    "species": "Pergularia daemia",
+    "artist": "Chandu Bandi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/142763138",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/kole-ori-ogba.webp"
+  },
+  "lapalapa-funfun": {
+    "species": "Jatropha curcas",
+    "artist": "Mohammed Kamal-Deen Fuseini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/photos/200234353",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/lapalapa-funfun.webp"
+  },
+  "mangoro": {
+    "species": "Mangifera indica",
+    "artist": "Billjones94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_leaf_beetle_(Chrysomelidae)_captured_on_a_leaf_of_Mangifera_indica.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/mangoro.webp"
+  },
+  "odundun": {
+    "species": "Kalanchoe crenata",
+    "artist": "Forest & Kim Starr",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr_071024-8809_Kalanchoe_crenata.jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/odundun.webp"
+  },
+  "oganwo": {
+    "species": "Khaya senegalensis",
+    "artist": "Wiki Farazi",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Khaya_senegalensis_at_Taman_Rekreasi_Taman_Sutera,_Kajang_20230708_165950.jpg",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/oganwo.webp"
+  },
+  "ogede-odo": {
+    "species": "Crinum jagus",
+    "artist": "Zac Peterson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/570669914",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ogede-odo.webp"
+  },
+  "oju-ologbo": {
+    "species": "Abrus precatorius",
+    "artist": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abrus_precatorius_(1463017430).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/oju-ologbo.webp"
+  },
+  "ope": {
+    "species": "Elaeis guineensis",
+    "artist": "Jungle Rebel from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_(37405991721).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ope.webp"
+  },
+  "ope-oyinbo": {
+    "species": "Ananas comosus bracteatus",
+    "artist": "Daniel Dias",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/photos/271955302",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ope-oyinbo.webp"
+  },
+  "opoto": {
+    "species": "Ficus sur",
+    "artist": "Shaun Swanepoel",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/21073747",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/opoto.webp"
+  },
+  "oruwo": {
+    "species": "Morinda lucida",
+    "artist": "Denis Bastianelli",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/611903294",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/oruwo.webp"
+  },
+  "osan-wewe": {
+    "species": "Citrus × aurantiifolia",
+    "artist": "Attila Oláh",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/282436287",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/osan-wewe.webp"
+  },
+  "ose": {
+    "species": "Adansonia digitata",
+    "artist": "Steffen Bauer SaatPilot",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_(African_baobab),_tree_(SaatPilot).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ose.webp"
+  },
+  "owu": {
+    "species": "Gossypium hirsutum",
+    "artist": "Вячеслав Юсупов",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/334178909",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/owu.webp"
+  },
+  "sajeje": {
+    "species": "Alternanthera sessilis",
+    "artist": "Sam Kieschnick",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/30660107",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/sajeje.webp"
+  },
+  "soko": {
+    "species": "Celosia argentea",
+    "artist": "祐",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/175350755",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/soko.webp"
+  },
+  "taagiri": {
+    "species": "Lagenaria breviflora",
+    "artist": "Ricardo Lima",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/photos/170708221",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/taagiri.webp"
+  },
+  "tete": {
+    "species": "Amaranthus hybridus",
+    "artist": "Neptalí Ramírez Marcial",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/photos/11757648",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/tete.webp"
+  },
+  "ataare": {
+    "species": "Aframomum melegueta",
+    "artist": "Bamba Tubaab",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%91amako_gi_(Aframomum_melegueta).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/ataare.webp"
+  },
+  "obi": {
+    "species": "Cola acuminata",
+    "artist": "Ji-Elle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cola_acuminata-Jardin_botanique_de_Berlin.jpg",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/obi.webp"
+  },
+  "oloja-ebano": {
+    "species": "Tricalysia macrophylla",
+    "artist": "Herbarium of the University of Coimbra (COI)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:COI00005573_-_Tricalysia_macrophylla_-_Zenker,_Georg_August_-_460.jpg",
+    "representative": false,
+    "preserved": true,
+    "image": "/assets/botanical-plants/oloja-ebano.webp"
+  },
+  "orogbo": {
+    "species": "Garcinia kola",
+    "artist": "Eric Freyssinge",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garcinia_kola_(Cameroun)(1).jpg",
+    "representative": false,
+    "preserved": false,
+    "image": "/assets/botanical-plants/orogbo.webp"
+  },
+  "anikanwogbarun": {
+    "species": "Anthocleista vogelii",
+    "artist": "Meise Botanic Garden",
+    "license": "CC BY 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.gbif.org/occurrence/1839378276",
+    "representative": false,
+    "preserved": true,
+    "image": "/assets/botanical-plants/anikanwogbarun.webp"
+  },
+  "isu": {
+    "species": "Dioscorea alata",
+    "artist": "Thomas Gyselinck",
+    "license": "CC BY 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.gbif.org/occurrence/6452606750",
+    "representative": true,
+    "preserved": false,
+    "image": "/assets/botanical-plants/isu.webp"
+  }
+}
