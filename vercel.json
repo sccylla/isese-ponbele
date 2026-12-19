@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/es-mx/sitio",
+      "destination": "/api/es-mx-page?source=index.html"
+    },
+    {
+      "source": "/es-mx/sitio/:source*",
+      "destination": "/api/es-mx-page?source=:source*"
+    },
+    {
       "source": "/sitemap-formulas.xml",
       "destination": "/api/releases?slug=sitemap"
     },
@@ -64,5 +72,10 @@
       "destination": "/es-mx/enciclopedia",
       "permanent": true
     }
-  ]
+  ],
+  "functions": {
+    "api/es-mx-page.js": {
+      "includeFiles": "{*.html,heritage/**/*.html,odu/*.html}"
+    }
+  }
 }
