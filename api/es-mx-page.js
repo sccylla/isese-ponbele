@@ -1,40 +1,67 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const { parse } = require('parse5');
+const { mount, origin, pageRoute, localizedLink } = require('../es-mx/rutas');
 const dictionary = require('./dictionary');
 const word = require('./word');
 const orisa = require('./orisa');
 const releases = require('./releases');
 
-const origin = 'https://www.onisese.ng';
-const staticPages = new Set([
-  'index.html', 'about.html', 'consultation.html', 'credits.html', 'dictionary.html',
-  'heritage.html', 'ifa.html', 'isese.html', 'odu-ifa.html', 'oogun.html',
-  'oogun-document.html', 'orisas.html', 'orisa.html', 'store.html', 'yoruba-culture.html',
-  'heritage/isese-calendar.html', 'heritage/learn-yoruba.html', 'heritage/yoruba-history.html',
-  'heritage/yoruba-leaves.html', 'heritage/yoruba-names.html', 'heritage/yoruba-proverbs.html'
-]);
-
-const entryPage = /^(?:odu|heritage\/plants)\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/;
-const publishedRecord = /^(word|orisa|oogun)\/([^/?#\\]{1,200})$/u;
 const emptyPage = '<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><title>Página no encontrada</title></head><body><h1>Página no encontrada</h1><p><a href="/es-mx/sitio">Regresar a Isese Ponbele</a></p></body></html>';
 
 function queryValue(input) {
   return typeof input === 'string' ? input : undefined;
 }
 
-function localize(html, source, res) {
-  // A base URL keeps relative URLs for the existing media, CSS and script bundles working.
-  const original = source === 'index.html' ? '/' : '/' + source;
-  const sourceUrl = origin + original;
-  const base = new URL('.', sourceUrl).pathname;
-  const data = '<base href="' + origin + base + '"><meta name="isese-source-path" content="' +
-    original.replace(/[&<>"']/g, encodeURIComponent) + '"><script defer src="/es-mx/interfaz.js?v=1"></script>';
-  const headers = html.replace(/<html\b([^>]*)>/i, (_tag, attrs) =>
-    '<html' + attrs.replace(/\s+lang\s*=\s*["'][^"']*["']/i, '') + ' lang="es-MX">');
+function localize(html, source, req, res) {
+  const original = new URL(source === 'index.html' ? '/' : '/' + source, origin);
+  const current = new URL(req.url || '/', origin);
+  current.searchParams.delete('source');
+  current.pathname = source === 'index.html' ? mount : mount + original.pathname;
+  const edits = [];
+
+  function replace(location, text) {
+    edits.push({ start: location.startOffset, end: location.endOffset, text });
+  }
+
+  function visit(node) {
+    const tag = node.sourceCodeLocation;
+    if (node.tagName === 'html' && tag?.startTag) {
+      if (tag.attrs?.lang) replace(tag.attrs.lang, 'lang="es-MX"');
+      else edits.push({ start: tag.startTag.endOffset - 1, end: tag.startTag.endOffset - 1, text: ' lang="es-MX"' });
+    }
+    if (node.tagName === 'head' && tag?.startTag) {
+      const data = '<base href="' + new URL('.', original).pathname + '">' +
+        '<meta name="isese-source-path" content="' + escapeAttribute(original.pathname) + '">' +
+        '<script defer src="/es-mx/rutas.js?v=2"></script><script defer src="/es-mx/interfaz.js?v=2"></script>';
+      edits.push({ start: tag.startTag.endOffset, end: tag.startTag.endOffset, text: data });
+    }
+
+    const attribute = { a: 'href', area: 'href', form: 'action' }[node.tagName];
+    const location = tag?.attrs?.[attribute];
+    if (location && !node.attrs.some(attr => attr.name === 'hreflang')) {
+      const raw = node.attrs.find(attr => attr.name === attribute).value;
+      const next = localizedLink(raw, original, current);
+      if (next !== raw) replace(location, attribute + '="' + escapeAttribute(next) + '"');
+    }
+    for (const child of node.childNodes || []) visit(child);
+  }
+
+  visit(parse(html, { sourceCodeLocationInfo: true }));
+  edits.sort((a, b) => a.start - b.start);
+  let output = '';
+  let offset = 0;
+  for (const edit of edits) {
+    output += html.slice(offset, edit.start) + edit.text;
+    offset = edit.end;
+  }
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
-  // The fully translated Spanish guides are indexed in sitemap-es-mx.xml.
   res.setHeader('X-Robots-Tag', 'noindex, follow');
-  return res.end(headers.replace(/<head\b[^>]*>/i, '$&' + data));
+  return res.end(output + html.slice(offset));
+}
+
+function escapeAttribute(value) {
+  return value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 }
 
 function renderExisting(handler, req, res, source, query) {
@@ -46,7 +73,7 @@ function renderExisting(handler, req, res, source, query) {
     },
     end(html) {
       res.statusCode = response.statusCode;
-      return localize(/^<!doctype html>/i.test(html) ? html : emptyPage, source, res);
+      return localize(/^<!doctype html>/i.test(html) ? html : emptyPage, source, req, res);
     }
   };
   return handler({ method: req.method, query }, response);
@@ -68,25 +95,18 @@ module.exports = async (req, res) => {
       : '/es-mx/sitio/orisas.html');
     return res.end();
   }
-  if (source === 'dictionary' || /^dictionary\/(?:[a-z]|other)$/.test(source)) {
-    const letter = source === 'dictionary' ? '' : source.slice('dictionary/'.length);
-    return renderExisting(dictionary, req, res, source, {letter, page: queryValue(req.query?.page)});
+  const route = pageRoute(source);
+  if (route?.area === 'dictionary') {
+    return renderExisting(dictionary, req, res, source, {letter: route.letter, page: queryValue(req.query?.page)});
   }
-
-  const match = source.match(publishedRecord);
-  if (match) {
-    const [, area, slug] = match;
-    // Sitemap output belongs to the original public XML route, never to this HTML view.
-    if (!(area === 'oogun' && slug === 'sitemap')) {
-      return renderExisting({word, orisa, oogun: releases}[area], req, res, source, {slug});
-    }
+  if (route?.area) {
+    return renderExisting({word, orisa, oogun: releases}[route.area], req, res, source, {slug: route.slug});
   }
-
-  if (staticPages.has(source) || entryPage.test(source)) {
+  if (route?.file) {
     try {
-      const html = await fs.readFile(path.join(process.cwd(), source), 'utf8');
+      const html = await fs.readFile(path.join(process.cwd(), route.file), 'utf8');
       res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300');
-      return localize(html, source, res);
+      return localize(html, source, req, res);
     } catch (error) {
       if (error.code !== 'ENOENT') throw error;
     }

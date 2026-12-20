@@ -5,6 +5,10 @@
       "destination": "/api/es-mx-page?source=index.html"
     },
     {
+      "source": "/es-mx/sitio/",
+      "destination": "/api/es-mx-page?source=index.html"
+    },
+    {
       "source": "/es-mx/sitio/:source*",
       "destination": "/api/es-mx-page?source=:source*"
     },
